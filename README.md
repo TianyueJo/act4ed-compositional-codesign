@@ -33,55 +33,49 @@ replicates.
 
 As in the slides, we choose one policy for each skill before execution. For
 Open → Pick, the candidate combinations form
-$\Pi=\Pi_{\mathrm{Open}}\times\Pi_{\mathrm{Pick}}$. We score each combination by
+Π = Π<sub>Open</sub> × Π<sub>Pick</sub>. We score each combination by
 the probability that **the same run succeeds, finishes on time, and stays within
 the contact limit**:
 
-```math
-q_\pi(r)=\Pr_\mu[\text{success}\ \land\ T\le D\ \land\ C\le C_{\max}],\qquad r=(D,C_{\max}).
-```
+![qπ(r) = Prμ(success AND T ≤ D AND C ≤ Cmax), where r = (D, Cmax).](docs/equations/budget_success.svg)
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{\mathrm{Open}},\Pi_{\mathrm{Pick}}$ | Available Open and Pick policies. |
-| $\Pi$ and $\times$ | All candidate combinations; the Cartesian product pairs every Open policy with every Pick policy. Seven of each give 49 combinations. |
-| $\pi\in\Pi$ | One complete design: a fixed choice of one policy per skill. Here, $\pi$ denotes the combination, rather than one neural network. |
-| $\mu$ and $\Pr_\mu$ | The distribution of starting scenes/states, and probability over runs started from that distribution, including execution randomness. |
-| $T$ and $D$ | The run's total number of control steps, and the maximum allowed number of steps. |
-| $C$ and $C_{\max}$ | The run's total contact score, and the maximum allowed contact score. Contact is the cumulative robot-force-sum metric, **not energy, damage, or a certified safety limit**. |
-| $r=(D,C_{\max})$ | The system's time and contact budgets, shared across all stages. |
-| $\text{success}$ and $\land$ | Success uses the benchmark's original task criterion; $\land$ means **all** conditions must hold on the same run. |
-| $q_\pi(r)$ | The probability that design $\pi$ succeeds within both budgets; between 0 and 1. The subscript identifies the design and the argument identifies the budgets. |
+| Π<sub>Open</sub>, Π<sub>Pick</sub> | Available Open and Pick policies. |
+| Π and × | All candidate combinations; the Cartesian product pairs every Open policy with every Pick policy. Seven of each give 49 combinations. |
+| π ∈ Π | One complete design: a fixed choice of one policy per skill. Here, π denotes the combination, rather than one neural network. |
+| μ and Pr<sub>μ</sub> | The distribution of starting scenes/states, and probability over runs started from that distribution, including execution randomness. |
+| T and D | The run's total number of control steps, and the maximum allowed number of steps. |
+| C and C<sub>max</sub> | The run's total contact score, and the maximum allowed contact score. Contact is the cumulative robot-force-sum metric, **not energy, damage, or a certified safety limit**. |
+| r = (D, C<sub>max</sub>) | The system's time and contact budgets, shared across all stages. |
+| success and ∧ | Success uses the benchmark's original task criterion; ∧ means **all** conditions must hold on the same run. |
+| q<sub>π</sub>(r) | The probability that design π succeeds within both budgets; between 0 and 1. The subscript identifies the design and the argument identifies the budgets. |
 
-For example, $q_\pi(r)=0.6$ means that 60% of runs meet **all three** conditions.
+For example, q<sub>π</sub>(r) = 0.6 means that 60% of runs meet **all three** conditions.
 A successful run that exceeds either budget does not count. Failures remain in
 the denominator and keep the resources already spent.
 
 The slides pose two queries:
 
-```math
-\pi^*(r)\in\mathrm{arg\,max}_{\pi\in\Pi}\,q_\pi(r).
-```
+![π*(r) belongs to argmax over π in Π of qπ(r).](docs/equations/choose_design.svg)
 
-**Given budgets, choose a design.** $\mathrm{arg\,max}$ returns the
+**Given budgets, choose a design.** **argmax** returns the
 combination(s) with the highest success probability within those budgets;
-$\pi^*(r)$ is a chosen maximizer. In experiments, the solver uses estimates
-$\hat q_\pi(r)$ computed from component measurements, then checks its choice on
+π*(r) is a chosen maximizer. In experiments, the solver uses estimates
+q̂<sub>π</sub>(r) computed from component measurements, then checks its choice on
 validation runs.
 
-```math
-\mathcal A_p=\mathrm{Min}\{r:\max_{\pi\in\Pi}q_\pi(r)\ge p\}.
-```
+![A_p is the Pareto-minimal set of budgets r for which the maximum qπ(r) over candidate designs is at least p.](docs/equations/minimal_budgets.svg)
 
-**Given a success requirement, find minimal budgets.** $p$ is the required
-probability, such as 0.5. $\max$ returns the highest probability among candidate
-designs; the braces collect budgets where some design reaches $p$.
-$\mathrm{Min}$ keeps the budgets that cannot be reduced in one resource
-without increasing the other or losing feasibility. $\mathcal A_p$ is this
+**Given a success requirement, find minimal budgets.** **p** is the required
+probability, such as 0.5. **max** returns the highest probability among candidate
+designs; the braces collect budgets where some design reaches p.
+**Min** keeps the budgets that cannot be reduced in one resource
+without increasing the other or losing feasibility. A<sub>p</sub> is this
 Pareto front: several time–contact trade-offs may qualify, rather than one best
-budget. In the slides' functionality notation $f=(G,p)$, $G$ is the set of
-acceptable final states. Our experiments fix $G$ to native task success and vary
-the reliability requirement $p$.
+budget. In the slides' functionality notation f = (G, p), **G** is the set of
+acceptable final states. Our experiments fix G to native task success and vary
+the reliability requirement p.
 
 * **Category theory:** state spaces are objects; fixed skills are stochastic
   kernels with resource consumption and absorbing failure. Kleisli composition
