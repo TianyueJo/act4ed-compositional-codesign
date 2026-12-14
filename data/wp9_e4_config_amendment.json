@@ -1,0 +1,31 @@
+{
+  "VAL_read_for_WP9": false,
+  "actual_E4_results_computed": false,
+  "config": {
+    "bootstrap_fallback": [
+      1000,
+      500,
+      200
+    ],
+    "bootstrap_replicates": 1000,
+    "bootstrap_seconds": 600,
+    "bootstrap_seed": 91014400,
+    "expected_per_candidate": 64,
+    "expected_train_batches": 4,
+    "expected_train_configurations": 16,
+    "n_min": 8
+  },
+  "created_utc": "2026-12-07T05:02:38.143388+00:00",
+  "fallback": "if any nominal candidate bin below8 OR that candidate has missing recorded opening, whole candidate uses K1 for every class; missing pooled prefix input also uses candidate K1",
+  "global_freeze": {
+    "choices_field": "E4",
+    "hash_link": "files['FROZEN_CHOICES.json'] equals choices_sha256",
+    "manifest_name": "FROZEN_CHOICES_MANIFEST.json"
+  },
+  "new_environment_steps": 0,
+  "parent_plan_path": "outputs/wp9_component_solver_20261207_v1/PLAN.json",
+  "parent_plan_sha256": "2e6e0129eaa1bc6033317fc8da5341658d5e98962283bfafbea605a95d6c7d39",
+  "protocol": "wp9-e4-config-amendment-v1",
+  "reason": "Specify previously unlisted E4 bootstrap RNG seed/time budget before any actual E4 calculation; no model, data, threshold, or query change",
+  "root_instruction": "seed91007000+7000+400, cap600seconds; global choices E4 field and independent permanent freeze manifest"
+}

@@ -1,0 +1,12 @@
+{
+  "actual_metadata_preflight": "study:///outputs/remote_audits/wp10a_TRAIN_panel_coverage_metadata_20261207.json",
+  "actual_metadata_preflight_sha256": "943158558749bc48ae2b1504a31019c6a107b9e52c518ffc7d79f8cee267a64d",
+  "original_two_real_sources_not_independent128configs": true,
+  "qualification": "Matching declared TRAIN scene/init/lane/spawn metadata, not bitwise GPU trajectories or independent128starts",
+  "same16configuration_lane_metadata": true,
+  "same_official_spawn_metadata": true,
+  "source_configuration_counts": {
+    "7000": 16,
+    "7001": 16
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "analysis_episodes": 256,
+  "control_cap": 115200,
+  "mirrored_counted_once": true,
+  "new_control_confirmed": 46064,
+  "new_control_reserved": 46064,
+  "new_training": 0,
+  "new_updates": 0,
+  "physical_episodes": 288,
+  "raw_lane_tick_cap": 13824,
+  "raw_lane_ticks_confirmed": 1152,
+  "raw_lane_ticks_reserved": 1152,
+  "smoke_episodes": 32
+}

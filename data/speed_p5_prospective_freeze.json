@@ -1,0 +1,10 @@
+{
+  "combinations": [
+    "open_original__scale1.0|pick_original__scale0.8",
+    "open_original__scale1.0|pick_original__scale1.0"
+  ],
+  "created_before_P5_submission": true,
+  "frozen_choices_sha256": "ce6a7f7c6e75d310307f3f1aac160cd8081c26fee2262b88ca32bab2f77cb891",
+  "panels_manifest_sha256": "e61547230d147530124f8e6a90c5f640e38f8a1280c655537abc9430f54924d7",
+  "plan_p5_sha256": "3a38c448cd8cabfef6a54a2f8778a37bb5398d532fa541806883d2ac047d74c5"
+}

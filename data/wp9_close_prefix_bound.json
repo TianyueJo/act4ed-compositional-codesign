@@ -1,0 +1,80 @@
+{
+  "E0_receipt_sha256": "1fc751187a1ef6ff9ac3c25531e4f610776f1bc9e61bd7e3852a5b55279d34f9",
+  "bootstrap_elapsed_seconds": 0.0899615278467536,
+  "bootstrap_replicates": 1000,
+  "completed_before_trim": 1000,
+  "config_amendment_sha256": "ec83972f7fdf4d796b34b964feb93af6041329dd78e72cd21320afb35ab26cad",
+  "configuration_clusters": 16,
+  "events": {
+    "D0_C0": {
+      "approximate_cluster95_upper": 0.3046875,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.171875,
+      "event_count": 44,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.21541369027305707
+    },
+    "D0_C1": {
+      "approximate_cluster95_upper": 0.3671875,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.21875,
+      "event_count": 56,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.2655431998953891
+    },
+    "D0_C2": {
+      "approximate_cluster95_upper": 0.3830078124999998,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.23046875,
+      "event_count": 59,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.2779449873379082
+    },
+    "D1_C0": {
+      "approximate_cluster95_upper": 0.3125,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.1796875,
+      "event_count": 46,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.22383230565149131
+    },
+    "D1_C1": {
+      "approximate_cluster95_upper": 0.37890625,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.23046875,
+      "event_count": 59,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.2779449873379082
+    },
+    "D1_C2": {
+      "approximate_cluster95_upper": 0.41015625,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.2578125,
+      "event_count": 66,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.30670595324097294
+    },
+    "reachClose": {
+      "approximate_cluster95_upper": 0.46484375,
+      "data_screening_upper_below_half": true,
+      "empirical_event_probability": 0.3046875,
+      "event_count": 78,
+      "formal_uniform_infeasibility_certificate": false,
+      "n": 256,
+      "nominal_iid_CP95_upper": 0.35549536401932313
+    }
+  },
+  "failure_costs_retained": true,
+  "pooled_close_groups": 4,
+  "qualification": "The event inclusion is exact; bootstrap coverage is approximate, pointwise, and not a certificate for any untested Close or continuous interface. Nominal CP requires iid episodes, which is not established by repeated configurations/processes and shared candidates. No already-paid measurement saving is claimed.",
+  "requested_bootstrap_replicates": 1000,
+  "structural_bound": "q_Close(D,C) <= P(reachClose, prefix_T<=D, prefix_C<=C) for a fixed prefix law and nonnegative downstream costs",
+  "study_plan_sha256": "2e6e0129eaa1bc6033317fc8da5341658d5e98962283bfafbea605a95d6c7d39",
+  "time_limited": false
+}

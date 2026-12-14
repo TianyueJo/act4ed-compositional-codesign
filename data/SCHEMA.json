@@ -1,0 +1,142 @@
+{
+  "arrays": {
+    "wp10a_observed_array.json": {
+      "cids": [
+        "O1/P1",
+        "O2/P6",
+        "O4/P7",
+        "O6/P1",
+        "O6/P3",
+        "O6/P5",
+        "O6/P7"
+      ],
+      "keys": [
+        "array",
+        "cids",
+        "layout"
+      ],
+      "layout_rows": 64,
+      "shape": [
+        7,
+        64,
+        3
+      ]
+    },
+    "wp11_observed_array.json": {
+      "cids": [
+        "O6/P3",
+        "O4/P7"
+      ],
+      "keys": [
+        "array",
+        "cids",
+        "layout",
+        "smoke_excluded"
+      ],
+      "layout_rows": 128,
+      "shape": [
+        2,
+        128,
+        3
+      ]
+    },
+    "wp9_prospective_observed_seed7000.json": {
+      "cids": [
+        "O1/P1",
+        "O1/P2",
+        "O1/P4",
+        "O2/P1",
+        "O2/P2",
+        "O2/P3",
+        "O2/P4",
+        "O3/P1",
+        "O3/P3",
+        "O4/P1",
+        "O4/P2",
+        "O4/P4"
+      ],
+      "keys": [
+        "array",
+        "cids",
+        "layout"
+      ],
+      "layout_rows": 64,
+      "shape": [
+        12,
+        64,
+        3
+      ]
+    },
+    "wp9_prospective_observed_seed7001.json": {
+      "cids": [
+        "O1/P1",
+        "O1/P2",
+        "O1/P3",
+        "O1/P4",
+        "O2/P1",
+        "O3/P1",
+        "O3/P2",
+        "O3/P3",
+        "O3/P4",
+        "O4/P2",
+        "O4/P3"
+      ],
+      "keys": [
+        "array",
+        "cids",
+        "layout"
+      ],
+      "layout_rows": 64,
+      "shape": [
+        11,
+        64,
+        3
+      ]
+    }
+  },
+  "csv_rows": {
+    "wp10a_all_query_scores.csv": 54,
+    "wp11_nine_budget_counts.csv": 9,
+    "wp9_prospective_e2_all_queries.csv": 288
+  },
+  "metric_order": [
+    "native_success",
+    "T_control_steps",
+    "C_robot_force_sum"
+  ],
+  "no_new_statistics": true,
+  "schema": "ACT4ED_OFFLINE_DATA_INDEX_V1",
+  "stored_uncertainty": "wp9_e1_uncertainty_seed*.json; other result JSONs retain their own original stored summaries; no bootstrap replicate banks exported.",
+  "wp10a_training": {
+    "chain_records": 1040,
+    "coverage_pairs": 49,
+    "file": "wp10a_train_bank.json",
+    "native_rows_per_skill": {
+      "Original": 128,
+      "each_other_candidate": 64
+    },
+    "physically_measured_TRAIN_pairs": 31,
+    "records_schema": "pair,cid,source_seed,source_phase,source_episode_id,sample_id,open_ok,ta,ca,downstream,total_t,total_c,success,h,opening_fraction,tcp_object_distance,block(build,init,build_index,repeat,task_plan_index),lane"
+  },
+  "wp9_close": {
+    "chain_rows": "C1..C4,64 each",
+    "file": "wp9_close.json",
+    "missing_entry_opening": "preserved as null; all chainK3 candidates fall back to K1",
+    "native_rows": "C1..C4,64 each",
+    "prefix_rows": 256
+  },
+  "wp9_training": {
+    "seed7000": {
+      "features": 8,
+      "file": "wp9_seed7000.json",
+      "native": "native.open/pick",
+      "records": 256
+    },
+    "seed7001": {
+      "features": 8,
+      "file": "wp9_seed7001.json",
+      "native": "native.open/pick",
+      "records": 256
+    }
+  }
+}

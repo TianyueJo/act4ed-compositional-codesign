@@ -1,0 +1,20 @@
+{
+  "validated_utc": "2026-12-14T21:08:23.823652+00:00",
+  "python": "3.12.8",
+  "numpy": "2.4.4",
+  "matplotlib": "3.10.9",
+  "tests_passed": 24,
+  "tests_failed": 0,
+  "exported_evidence_hashes_checked": 131,
+  "archived_source_hashes_checked": 138,
+  "python_sources_ast_checked": 123,
+  "broken_local_document_links": 0,
+  "new_simulation_transitions": 0,
+  "new_optimizer_updates": 0,
+  "scope": "Editable package installed in a separate venv using existing numerical libraries; simulation/training was not re-run. Validation was performed locally; hosted CI was not run.",
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "python scripts/reproduce.py --output-dir results",
+    "python scripts/check_submission.py"
+  ]
+}

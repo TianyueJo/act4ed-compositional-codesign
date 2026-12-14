@@ -1,0 +1,362 @@
+[
+  {
+    "arm": "close_control_s7000",
+    "seed": 7000,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1996659,
+    "reserved_transitions_in_local_cost_receipt": 1996659,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 15168
+    },
+    "receipt_sha256": "94be5f52b4006f72feb674bc288a05f17a3e2d788c8c3cd5d11945efca4e416e",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "close_control_s7001",
+    "seed": 7001,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 15752
+    },
+    "receipt_sha256": "f906f2c03cb2f9566bbdbd631710afe23bea30914986071abe9be012ce4bbddd",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "close_fast_s7000",
+    "seed": 7000,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 15366
+    },
+    "receipt_sha256": "08473b6c82daf7a06f3376644deca60c02acec84e4a6c2d21f062ff54b898764",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "close_fast_s7001",
+    "seed": 7001,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 16192
+    },
+    "receipt_sha256": "757871aa4d1ca86cefec3f093c8cc1091b0745f8471f848b78efb32d0de3943e",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "close_gentle_s7000",
+    "seed": 7000,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997037,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 16173
+    },
+    "receipt_sha256": "772e42641db7593b6b97b0500f4a4406da7146541912d6bebec174a1eca1ca84",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "close_gentle_s7001",
+    "seed": 7001,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 16696
+    },
+    "receipt_sha256": "0bca68c889758eeea124a9225754c339bff3725e9bcc87ec63ee72c4dd494463",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_control_s7000",
+    "seed": 7000,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 8977
+    },
+    "receipt_sha256": "58a3ade25091f64117bfe666ed798ac69699a1536b0e1ea6142a6054be0588c0",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_control_s7001",
+    "seed": 7001,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1996974,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 9136
+    },
+    "receipt_sha256": "5889be9a223b5cc9f1afa99430e6a2f652a939c9a0d3977c946b24f9de32b96f",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_fast_s7000",
+    "seed": 7000,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 10025
+    },
+    "receipt_sha256": "bc4ac2386e950936013d556bf4fd01025bf19080d416ef9736b24b3791c5d409",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_fast_s7001",
+    "seed": 7001,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 10076
+    },
+    "receipt_sha256": "95fbc427a52d42108df25fcbb2fe6213dcdbe1c3e76a6cb69f431d51257afbe2",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_gentle_s7000",
+    "seed": 7000,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 10000
+    },
+    "receipt_sha256": "928cdaaadd5881e850c9e1090f46f5f112f1669d4a4ba75d6d6edb02c59b7119",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "open_gentle_s7001",
+    "seed": 7001,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1997100,
+    "reserved_transitions_in_local_cost_receipt": 1997100,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "ppo": 10311
+    },
+    "receipt_sha256": "68ade9abcc8b490c9d63db76886acd6818cee6bc401e729e4596cb43195393eb",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_control_s7000",
+    "seed": 7000,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15234,
+      "alpha": 15234,
+      "critic": 30466
+    },
+    "receipt_sha256": "73d84d7ca84514ba4841ded0720961e1233bf8f50b04f6b60c8badac01e50cd6",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_control_s7001",
+    "seed": 7001,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "46afbc2808c5dad688bde0c2b470a74b6dc9e27ad2cb10af4f84f8f4ecfb7be3",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_fast_s7000",
+    "seed": 7000,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "8a6d7ac7fd607cc62922a19cd0e1c3ca4567817989e405a8910828e2c578d250",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_fast_s7001",
+    "seed": 7001,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "324dc8205d9815ce39e5dd78f04ea2b78f6ee018b24b0432fb18f1df141d24b7",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_gentle_s7000",
+    "seed": 7000,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "82056478b4a3ce279dce1d360f8497b4a54efb7792f37822962324c4e8783e48",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "pick_gentle_s7001",
+    "seed": 7001,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15554,
+      "alpha": 15554,
+      "critic": 31106
+    },
+    "receipt_sha256": "48b3b314ac690673f663d01b62e1462639c62cbe89bc1d1fff0aa0ca70815620",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_control_s7000",
+    "seed": 7000,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15522,
+      "alpha": 15522,
+      "critic": 31043
+    },
+    "receipt_sha256": "f1183c433921a60c87f1492854606738a089220fcc8e86ab0caade041b3ce846",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_control_s7001",
+    "seed": 7001,
+    "reward": "control",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "c257fff5d00bc953e82cb5d0758c0d8d8b87300e1e8b5a84d02f002c4d76748d",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_fast_s7000",
+    "seed": 7000,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15553,
+      "alpha": 15553,
+      "critic": 31106
+    },
+    "receipt_sha256": "2de9b4ac3a44504e97b41d0618d950b1ec30f3c32456d0387b4cf7195ef5f017",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_fast_s7001",
+    "seed": 7001,
+    "reward": "fast",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "5200d951b01e82182cc83148f643b370ca66bb6d93a096e9c05331650a137279",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_gentle_s7000",
+    "seed": 7000,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15455,
+      "alpha": 15455,
+      "critic": 30909
+    },
+    "receipt_sha256": "18e149d867132bda19af7cc2d0cc327934d7a970b83f474546a73ceaa4336f6b",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  },
+  {
+    "arm": "place_gentle_s7001",
+    "seed": 7001,
+    "reward": "gentle",
+    "train_cap": 4000000,
+    "confirmed_transitions_in_local_cost_receipt": 1999998,
+    "reserved_transitions_in_local_cost_receipt": 1999998,
+    "local_receipt_status": "completed",
+    "gradient_steps_in_local_receipt": {
+      "actor": 15713,
+      "alpha": 15713,
+      "critic": 31426
+    },
+    "receipt_sha256": "fcbd2e5a0efb0af04758c8f121b52929ac4e51f99be07d228ce7d7a1baac0015",
+    "scope": "historical local receipts, not a new training run or assumed final checkpoint availability"
+  }
+]

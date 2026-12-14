@@ -1,0 +1,9 @@
+{
+  "O1/P1": "open_original|pick_original",
+  "O2/P6": "open_control_s7000|pick_fast_s7001",
+  "O4/P7": "open_gentle_s7000|pick_gentle_s7001",
+  "O6/P1": "open_fast_s7001|pick_original",
+  "O6/P3": "open_fast_s7001|pick_fast_s7000",
+  "O6/P5": "open_fast_s7001|pick_control_s7001",
+  "O6/P7": "open_fast_s7001|pick_gentle_s7001"
+}

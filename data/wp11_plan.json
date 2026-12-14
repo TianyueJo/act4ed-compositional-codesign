@@ -1,0 +1,211 @@
+{
+  "analysis": {
+    "alpha": 0.05,
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 2026120711,
+    "confirmation": "BOTH observed signed differences > 0 AND both Holm adjusted p < 0.05",
+    "figure_two_sided_quantiles": [
+      0.025,
+      0.975
+    ],
+    "multiplicity": "Holm step-down, exactly two preregistered one-sided tests",
+    "no_independent_training_seed_or_universal_calibration_claim": true,
+    "one_sided_lower_quantile": 0.05,
+    "p_value": "mean(bootstrap signed difference <= 0), as requested; approximate bootstrap-tail statistic",
+    "primary": "paired scene-cluster percentile bootstrap; pooled episode ratio per resample",
+    "sensitivity": [
+      "batch cluster paired bootstrap",
+      "exact one-sided McNemar binomial discordance tail"
+    ]
+  },
+  "cids": [
+    "O6/P3",
+    "O4/P7"
+  ],
+  "combinations": [
+    {
+      "choices": {
+        "open": "open_fast_s7001",
+        "pick": "pick_fast_s7000"
+      },
+      "cid": "O6/P3",
+      "combination_id": "open_fast_s7001|pick_fast_s7000",
+      "label": "A",
+      "policies": {
+        "open": {
+          "candidate_id": "open_fast_s7001",
+          "checkpoint": "study:///outputs/training/open_fast_s7001/latest.pt",
+          "checkpoint_sha256": "15de29b1229e9a15ee6e8d4cd17c1f45a940516eded2a50cdb974dd645f8a952",
+          "config": "study:///work/checkpoints/rl/set_table/open/kitchen_counter/config.yml",
+          "config_sha256": "9a9d8c3dfeefbde348f620213133a75fa469d001e6e571786e210a877caba64f"
+        },
+        "pick": {
+          "candidate_id": "pick_fast_s7000",
+          "checkpoint": "study:///outputs/training/pick_fast_s7000/latest.pt",
+          "checkpoint_sha256": "4e2f346d1bfeb75ad2b4c3da85404cc40c5902459a01638569598fee7379c719",
+          "config": "study:///work/checkpoints/rl/set_table/pick/024_bowl/config.yml",
+          "config_sha256": "05c7bf44ca1f76051c2fd6d1a0ff514f42dca4f4ac00e0001a7e7f62217dede1"
+        }
+      }
+    },
+    {
+      "choices": {
+        "open": "open_gentle_s7000",
+        "pick": "pick_gentle_s7001"
+      },
+      "cid": "O4/P7",
+      "combination_id": "open_gentle_s7000|pick_gentle_s7001",
+      "label": "B",
+      "policies": {
+        "open": {
+          "candidate_id": "open_gentle_s7000",
+          "checkpoint": "study:///outputs/training/open_gentle_s7000/latest.pt",
+          "checkpoint_sha256": "85779c37dda1fcbb460a8ab294e98377495fda6edd6695d7a8f1f2d1030af0da",
+          "config": "study:///work/checkpoints/rl/set_table/open/kitchen_counter/config.yml",
+          "config_sha256": "9a9d8c3dfeefbde348f620213133a75fa469d001e6e571786e210a877caba64f"
+        },
+        "pick": {
+          "candidate_id": "pick_gentle_s7001",
+          "checkpoint": "study:///outputs/training/pick_gentle_s7001/latest.pt",
+          "checkpoint_sha256": "9f3c85606410475c1e48789d1a8a560137598c0932d1b8a9343a12dba91b4186",
+          "config": "study:///work/checkpoints/rl/set_table/pick/024_bowl/config.yml",
+          "config_sha256": "05c7bf44ca1f76051c2fd6d1a0ff514f42dca4f4ac00e0001a7e7f62217dede1"
+        }
+      }
+    }
+  ],
+  "created_utc": "2026-12-07T12:36:07.987198+00:00",
+  "descriptive": {
+    "C": [
+      4511.794372558594,
+      6040.713852596283,
+      8352.916269746423
+    ],
+    "D": [
+      93,
+      97,
+      106
+    ]
+  },
+  "hypotheses": [
+    {
+      "C": 6040.713852596283,
+      "D": 93,
+      "id": "H-tight",
+      "negative": "B",
+      "positive": "A"
+    },
+    {
+      "C": 6040.713852596283,
+      "D": 106,
+      "id": "H-loose",
+      "negative": "A",
+      "positive": "B"
+    }
+  ],
+  "interpretation": {
+    "both_directions": "Among this preselected pair, the preferred combination changes with the requirement",
+    "confirms_solver_selection_ability": false,
+    "familiarity": "New initializations in familiar 21 scene families",
+    "neither_direction": "WP10A observed crossing was not confirmed on the new initializations",
+    "only_one_direction": "Report direction separately; do not call crossing confirmed",
+    "pair_selected_from_prior_WP10A": true,
+    "tests_pair_crossing_only": true
+  },
+  "no_prior_VAL_outcomes_read_by_this_protocol": true,
+  "panel": {
+    "OOD": false,
+    "configurations": 128,
+    "exclude_all_prior_operational_panels_both_hosts": true,
+    "history_source_inventory_is_not_prior_execution": true,
+    "known_scene_families": 21,
+    "lanes": 16,
+    "main_batches": 8,
+    "physical_trajectory_bitwise_pairing": false,
+    "same_declared_initial_states_across_A_B": true,
+    "seeds": [
+      211000,
+      212000,
+      213000,
+      214000,
+      215000,
+      216000,
+      217000,
+      218000
+    ],
+    "selection_salt": "wp11-prospective-128-plus-independent-smoke16-20261207-v1",
+    "smoke_seed": 219000
+  },
+  "panel_spec": {
+    "main_initializations": 128,
+    "main_seeds": [
+      211000,
+      212000,
+      213000,
+      214000,
+      215000,
+      216000,
+      217000,
+      218000
+    ],
+    "num_envs": 16,
+    "smoke_initializations": 16,
+    "smoke_seed": 219000
+  },
+  "physical": {
+    "accounting_unchanged": true,
+    "chain_step_limit": 400,
+    "env_id": "LocalDrawerRetrieval-v0",
+    "failed_episodes_retained_in_denominator": true,
+    "intermediate_teleports_or_resets": false,
+    "module_step_limit": 200,
+    "native_success_unchanged": true,
+    "num_envs": 16,
+    "split": "test",
+    "stage_contact_atol": 1e-05,
+    "stage_contact_rtol": 1e-06,
+    "stage_time_tolerance": 0
+  },
+  "protocol": "wp11-tradeoff-confirmation-v1",
+  "resources": {
+    "allowed_gpus": [
+      0,
+      1,
+      3
+    ],
+    "allowed_host": "w2",
+    "control_cap": 115200,
+    "deadline_epoch": 1796654167.9872684,
+    "max_worker_attempts": 1,
+    "new_training_cap": 0,
+    "new_update_cap": 0,
+    "raw_lane_tick_cap": 13824,
+    "separate_new_scope_not_borrowed_old_budget": true
+  },
+  "source_identity_map": "study:///outputs/wp10a_pooled_catalogue_20261207_v1/IDENTITY_MAP.json",
+  "source_identity_sha256": "a4309eb0fb0b65ab553af5999c20a4a70226078c6a0e943e7a57baa35bb6db0d",
+  "source_pins": {
+    "study:///work/evaluation_protocol_runtime_candidate_20261206_v6/integrated_report.py": "e789d7fd19576e7e84b4eed238a2b23130a2204962db457fb1458f7c1262b92b",
+    "study:///work/evaluation_protocol_runtime_candidate_20261206_v6/main.py": "2349854158e6cf63fed72a72a3bfd087ae8f5ce46a9bb0b8704e0214a053c09c",
+    "study:///work/evaluation_protocol_runtime_candidate_20261206_v6/raw_evaluate.py": "d159f70eb6fd5ae8435cccceafed637c02627f3b15617a63073bc91884841781",
+    "study:///work/localquick_20261206_v1/coordinator.py": "9ef20ea34ddbbee93209fca3fefe8eabaaebfcbb40983dc1acbc308ef675e86c",
+    "study:///work/wp10a_pooled_catalogue_20261207_v1/coordinator.py": "27d28fe4f674cedb4ecaa30ffb37c176afcb291ed9be97ad9f68d46f4c5e60c6",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/analysis.py": "ad6fb7a831ebb512384ed372e70716c38ca4e025b879073c619048a7d0e3886f",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/coordinator.py": "ceb5c6e91fc81b48b5df3c903362e2d532ada4470642ecebb878bc7a5f64eb67",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/panel_builder.py": "0bc92692914b0728fe9dd25c3295c1b7a15f639c293b87e3ae34e1ba273fa3f2",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/test_analysis_cpu.py": "e44786ab860af033b5fcca6b96bb0ff1569c693689f940eadcec02fec7e42918",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/test_coordinator_cpu.py": "eeb9b2c311908ac103003bb4270cfcffdced12db12b9e2bd4a911f85179989af",
+    "study:///work/wp11_tradeoff_confirmation_20261207_v1/test_panel_builder_cpu.py": "9f1caea79e662ce0846c27407924a551503735671b7dcc8514a9f9ba19797979"
+  },
+  "technical_smoke_amendment": {
+    "actual_per_combination": 16,
+    "excluded_from_main_analysis": true,
+    "independent_configurations": 16,
+    "inference_episodes_unchanged": 256,
+    "reason": "Immutable adopted evaluator requires exactly 16 lanes; single-lane execution would change the evaluator",
+    "requested_per_combination": 1,
+    "total_physical_episodes": 288
+  },
+  "user_plan_path": "local-home://.codex/attachments/c6c5299d-8ab6-4818-ad45-e1005062c45c/WP11_tradeoff_confirmation_PLAN.md",
+  "user_plan_sha256": "e80008de67233666cd5476a1ce87a9d1b48407a2f038fea7058c908e93e529f3"
+}

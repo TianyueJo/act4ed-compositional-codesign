@@ -1,0 +1,89 @@
+{
+  "combinations": 8,
+  "edges": [
+    {
+      "combination_id": "open_original__scale1.0|pick_original__scale1.0",
+      "open_candidate_id": "open_original__scale1.0",
+      "pair": [
+        0,
+        0
+      ],
+      "pick_candidate_id": "pick_original__scale1.0"
+    },
+    {
+      "combination_id": "open_original__scale1.0|pick_original__scale0.6",
+      "open_candidate_id": "open_original__scale1.0",
+      "pair": [
+        0,
+        1
+      ],
+      "pick_candidate_id": "pick_original__scale0.6"
+    },
+    {
+      "combination_id": "open_original__scale1.0|pick_original__scale0.8",
+      "open_candidate_id": "open_original__scale1.0",
+      "pair": [
+        0,
+        2
+      ],
+      "pick_candidate_id": "pick_original__scale0.8"
+    },
+    {
+      "combination_id": "open_original__scale1.0|pick_original__smooth0.5",
+      "open_candidate_id": "open_original__scale1.0",
+      "pair": [
+        0,
+        3
+      ],
+      "pick_candidate_id": "pick_original__smooth0.5"
+    },
+    {
+      "combination_id": "open_original__scale0.6|pick_original__scale1.0",
+      "open_candidate_id": "open_original__scale0.6",
+      "pair": [
+        1,
+        0
+      ],
+      "pick_candidate_id": "pick_original__scale1.0"
+    },
+    {
+      "combination_id": "open_original__scale0.6|pick_original__scale0.6",
+      "open_candidate_id": "open_original__scale0.6",
+      "pair": [
+        1,
+        1
+      ],
+      "pick_candidate_id": "pick_original__scale0.6"
+    },
+    {
+      "combination_id": "open_original__scale0.6|pick_original__scale0.8",
+      "open_candidate_id": "open_original__scale0.6",
+      "pair": [
+        1,
+        2
+      ],
+      "pick_candidate_id": "pick_original__scale0.8"
+    },
+    {
+      "combination_id": "open_original__scale0.6|pick_original__smooth0.5",
+      "open_candidate_id": "open_original__scale0.6",
+      "pair": [
+        1,
+        3
+      ],
+      "pick_candidate_id": "pick_original__smooth0.5"
+    }
+  ],
+  "open_degrees": {
+    "open_original__scale0.6": 4,
+    "open_original__scale1.0": 4
+  },
+  "pick_degrees": {
+    "pick_original__scale0.6": 2,
+    "pick_original__scale0.8": 2,
+    "pick_original__scale1.0": 2,
+    "pick_original__smooth0.5": 2
+  },
+  "selection_uses_chain_outcomes": false,
+  "status": "FIXED_METADATA_DESIGN"
+}

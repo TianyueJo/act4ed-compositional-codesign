@@ -1,0 +1,975 @@
+{
+  "scope": "First-party project code, original algorithm/report sources, and normalized historical training specs.",
+  "upstream_mshab_commit": "e9ff3d23496d38e4431c8d913e147ffa007f7f72",
+  "project_development_commit": "b8a6d935d5e5e0c0c3a6eb22aeba6d9ef09ec6b7",
+  "historical_scripts_note": "Historical paths and pin checks are preserved as evidence. Use scripts/reproduce.py for portable offline reproduction.",
+  "files": [
+    {
+      "source": "code/codesign_hab/__init__.py",
+      "destination": "implementation/hab/codesign_hab/__init__.py",
+      "sha256": "dd27069bfd32a5cb28b4e8767327f47e1e471fef5c22f2dc524c64cf1eeb75bb",
+      "bytes": 80,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/compose.py",
+      "destination": "implementation/hab/codesign_hab/compose.py",
+      "sha256": "ef70e5e5a023702d770efb1b90ea53a9fa6373bd1c360c794be389bf14fa0e48",
+      "bytes": 31375,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/evaluate.py",
+      "destination": "implementation/hab/codesign_hab/evaluate.py",
+      "sha256": "ac5665798ec7b1ea629b125595e382d73e8fea991f303c9ee207a5b3d53f0564",
+      "bytes": 21832,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/finetune.py",
+      "destination": "implementation/hab/codesign_hab/finetune.py",
+      "sha256": "7f6861a8d5adf13b7ab5f27caebd54a87da6a6f6593a27d162dd5a74fa2d8312",
+      "bytes": 17891,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/local_env.py",
+      "destination": "implementation/hab/codesign_hab/local_env.py",
+      "sha256": "f654e6f9443914ed467e6322f81d98b5fffc4dae00dc44ed094b7bd79c758966",
+      "bytes": 15147,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/prepare.py",
+      "destination": "implementation/hab/codesign_hab/prepare.py",
+      "sha256": "0a29189d8cf39528d401c79407c385ba3adeb664b189932983dacd1c26fab19e",
+      "bytes": 16895,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/reward.py",
+      "destination": "implementation/hab/codesign_hab/reward.py",
+      "sha256": "9b490032ead2716bc6c5a02cc2f93da465f19bf7610f06f884838ef03438746a",
+      "bytes": 2857,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "code/codesign_hab/worker.py",
+      "destination": "implementation/hab/codesign_hab/worker.py",
+      "sha256": "9b3dd29b1754011eb7ee5f1ab35d9e3c7efbc0aed4a90ad388e9287b144c9fea",
+      "bytes": 24848,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/__init__.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/__init__.py",
+      "sha256": "dd27069bfd32a5cb28b4e8767327f47e1e471fef5c22f2dc524c64cf1eeb75bb",
+      "bytes": 80,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/compose.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/compose.py",
+      "sha256": "ef70e5e5a023702d770efb1b90ea53a9fa6373bd1c360c794be389bf14fa0e48",
+      "bytes": 31375,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/evaluate.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/evaluate.py",
+      "sha256": "fb3596c9576f068f8827d7588976f753f91ea1bd35b71d24213959e69e307cbf",
+      "bytes": 28733,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/finetune.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/finetune.py",
+      "sha256": "7f6861a8d5adf13b7ab5f27caebd54a87da6a6f6593a27d162dd5a74fa2d8312",
+      "bytes": 17891,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/local_env.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/local_env.py",
+      "sha256": "f654e6f9443914ed467e6322f81d98b5fffc4dae00dc44ed094b7bd79c758966",
+      "bytes": 15147,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/prepare.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/prepare.py",
+      "sha256": "0a29189d8cf39528d401c79407c385ba3adeb664b189932983dacd1c26fab19e",
+      "bytes": 16895,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/reward.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/reward.py",
+      "sha256": "9b490032ead2716bc6c5a02cc2f93da465f19bf7610f06f884838ef03438746a",
+      "bytes": 2857,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_case_candidate_20261206_v1/evaluation_source/codesign_hab/worker.py",
+      "destination": "implementation/frozen_evaluation/codesign_hab/worker.py",
+      "sha256": "9b3dd29b1754011eb7ee5f1ab35d9e3c7efbc0aed4a90ad388e9287b144c9fea",
+      "bytes": 24848,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp1_prediction_hierarchy_20261207_v1/analyze.py",
+      "destination": "implementation/historical/wp1_prediction_hierarchy_20261207_v1/analyze.py",
+      "sha256": "14d92925a53e04197a338bb1fd41e07c44d4cf1e5cdc96e649d9e0380ee634d2",
+      "bytes": 23355,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp1_prediction_hierarchy_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp1_prediction_hierarchy_20261207_v1/test_cpu.py",
+      "sha256": "157029d1122acaab16377d94dde14668a85b633d44bf8a0ad8a29c44b0bf100a",
+      "bytes": 6393,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp2_feasibility_surface_20261207_v1/analyze.py",
+      "destination": "implementation/historical/wp2_feasibility_surface_20261207_v1/analyze.py",
+      "sha256": "ebe4741f427ec8d0ba3c68b0d4b5300704cd697f409789e1f5070638157252c8",
+      "bytes": 27097,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp2_feasibility_surface_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp2_feasibility_surface_20261207_v1/test_cpu.py",
+      "sha256": "d3ddf8919efcb4360e90c6cefd473587d10c4b869720721d2f12baf34effa47e",
+      "bytes": 5980,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp2_newquery_prediction_freeze_20261207_v1/forecast.py",
+      "destination": "implementation/historical/wp2_newquery_prediction_freeze_20261207_v1/forecast.py",
+      "sha256": "1c2998fb3716995dc6f421c1730d92971a8013251f213019c5d53df98176f2c8",
+      "bytes": 9775,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp2_newquery_prediction_freeze_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp2_newquery_prediction_freeze_20261207_v1/test_cpu.py",
+      "sha256": "c121c4e4ac82ac576ac6fba52ee78edc8d32f07ab41cbd14ca0ea8035a7adc5a",
+      "bytes": 4457,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_analysis_20261207_v1/analyze.py",
+      "destination": "implementation/historical/wp4_close_analysis_20261207_v1/analyze.py",
+      "sha256": "c9de7614db4b08e78777496df9eaf35b98884829ea99355c258234b20a2447eb",
+      "bytes": 27513,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_analysis_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp4_close_analysis_20261207_v1/test_cpu.py",
+      "sha256": "140abaf651d1dceb774aa504f1159467bbfafe7d88af5fb3091624ea5e8f0350",
+      "bytes": 6682,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_analysis_20261207_v2/analyze.py",
+      "destination": "implementation/historical/wp4_close_analysis_20261207_v2/analyze.py",
+      "sha256": "b657fb059184b15a8c81c96d567c7cfb8357d4d4dbd839c7f1df342f50e26b39",
+      "bytes": 29899,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_analysis_20261207_v2/consume_ready.py",
+      "destination": "implementation/historical/wp4_close_analysis_20261207_v2/consume_ready.py",
+      "sha256": "70579f1071760cbf922f32c95ffb722cca93f6cb6e3b27c8f59f85e6cfae42aa",
+      "bytes": 3745,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_analysis_20261207_v2/test_cpu.py",
+      "destination": "implementation/historical/wp4_close_analysis_20261207_v2/test_cpu.py",
+      "sha256": "a030defc8c123ac9a652ffc89128bb8f74f53ba0627bcee60265bd27aeb84ebf",
+      "bytes": 8658,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_dualquery_report_20261207_v1/consume_ready.py",
+      "destination": "implementation/historical/wp4_close_dualquery_report_20261207_v1/consume_ready.py",
+      "sha256": "552f7de5f79ba2b2bf2731aace0b316234032d22d781ab48f3bef2444daab7d8",
+      "bytes": 3810,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_dualquery_report_20261207_v1/report.py",
+      "destination": "implementation/historical/wp4_close_dualquery_report_20261207_v1/report.py",
+      "sha256": "5d8eabb77013338cc66167c5aa074e861956353b3b065b4008163910fec8dce9",
+      "bytes": 14544,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp4_close_dualquery_report_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp4_close_dualquery_report_20261207_v1/test_cpu.py",
+      "sha256": "04b761f46442f1d3683462299ffd6f4d41cf211b10c2d0b7eb2022f3511566e4",
+      "bytes": 2658,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_newval_prediction_scores_20261207_v1/consume_ready.py",
+      "destination": "implementation/historical/wp5_newval_prediction_scores_20261207_v1/consume_ready.py",
+      "sha256": "42c550425b7035343b3372d8435bd588be86844fab8b90b538b63a0e63066995",
+      "bytes": 4204,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_newval_prediction_scores_20261207_v1/score.py",
+      "destination": "implementation/historical/wp5_newval_prediction_scores_20261207_v1/score.py",
+      "sha256": "9adae06c880114ae379cf23f894167ebf49484e6fb13279fb9b13bf59d08ec24",
+      "bytes": 25295,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_newval_prediction_scores_20261207_v1/summarize.py",
+      "destination": "implementation/historical/wp5_newval_prediction_scores_20261207_v1/summarize.py",
+      "sha256": "c7e21ab612b8f2ead689cab3068e7eaf8ee74690075dc939162647ec6bde3c54",
+      "bytes": 5506,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_newval_prediction_scores_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp5_newval_prediction_scores_20261207_v1/test_cpu.py",
+      "sha256": "c5fd816305738832515f50ee95330a05ba0a9982c9f45d49bfde4ee6fba51518",
+      "bytes": 5785,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_route_performance_20261207_v1/report.py",
+      "destination": "implementation/historical/wp5_route_performance_20261207_v1/report.py",
+      "sha256": "e5c43539f98fa5c0043c0953cd3c7e21667e4d84fdf4ad40192a1c7306152bc8",
+      "bytes": 13121,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp5_route_performance_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp5_route_performance_20261207_v1/test_cpu.py",
+      "sha256": "f0dde1a3268811ed97a19680b06fd47d2c5e01d6bdbd8db7d21f8c82bc627f49",
+      "bytes": 3104,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp8_exact_toy_20261207_v1/run.py",
+      "destination": "implementation/historical/wp8_exact_toy_20261207_v1/run.py",
+      "sha256": "77b5e422c83eb85e66b4c04dbb7b7e3e7771dcf6604f8fa32ec97ee59eb537c9",
+      "bytes": 10414,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp8_exact_toy_20261207_v1/run_v2.py",
+      "destination": "implementation/historical/wp8_exact_toy_20261207_v1/run_v2.py",
+      "sha256": "b2c608a45409bd710cd10bbc915f63068123d44f5b314ea49ed081a3ce52f6d8",
+      "bytes": 10442,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp8_composition_extension_20261207_v1/render.py",
+      "destination": "implementation/historical/wp8_composition_extension_20261207_v1/render.py",
+      "sha256": "6bccfb50808b06cd5874f0181332191c84f3baf807c19390db00e2dde99fff45",
+      "bytes": 3102,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp8_composition_extension_20261207_v1/render_v2.py",
+      "destination": "implementation/historical/wp8_composition_extension_20261207_v1/render_v2.py",
+      "sha256": "92f80ab0af849bc6746d39712e4ab69b77442786439a80e190efa2097435d65d",
+      "bytes": 3153,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/close_experiment.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/close_experiment.py",
+      "sha256": "6cbc2b2f98c0ab384c19a27161ab9007c7c3b156e4566d12e9dbb19585cbd4f8",
+      "bytes": 20187,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/complete_pipeline.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/complete_pipeline.py",
+      "sha256": "5b2997cd7b2ea8b7fa9798534a9634d52e1996797b057b0aab22f09d860c93eb",
+      "bytes": 5682,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/data_adapter.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/data_adapter.py",
+      "sha256": "3216d19e613537c37a3d61db6241fbd46dd90053f58b9224cf643bb176fe43a3",
+      "bytes": 23539,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/finalize_outputs.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/finalize_outputs.py",
+      "sha256": "6954d19a21f3d62a0b761184885e269571380de41041f533f9dc023a7a4f21d3",
+      "bytes": 11841,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/numeric_experiments.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/numeric_experiments.py",
+      "sha256": "26b434db78f9622037d7211be05389503494b9cdb907bf30a7135d4c54f2aa88",
+      "bytes": 14358,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/report_outputs.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/report_outputs.py",
+      "sha256": "34705819996d2834750b4fde7f4f250bcd20990d050aad2934d4f3f4eb741252",
+      "bytes": 34034,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/run_local.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/run_local.py",
+      "sha256": "60b576f689c3e8583a1484dd810da212f91bdb1c1e45af530350c152fcba1873",
+      "bytes": 14065,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/solver_core.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/solver_core.py",
+      "sha256": "aec3e22e53055ce218b8e728e54298763fc3407316a2d7fe16a9b7d8d9a15963",
+      "bytes": 17457,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/test_close_experiment_cpu.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/test_close_experiment_cpu.py",
+      "sha256": "5b3d6b9096f73d42362e5720b5a3c12cf4ae8232e4c36067cf208376a4571b50",
+      "bytes": 7077,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/test_cpu.py",
+      "sha256": "c71b68738b84a40d78acc6eda04cada934508c2607cbe76ac9ac529f149f5b72",
+      "bytes": 7551,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/test_data_adapter_cpu.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/test_data_adapter_cpu.py",
+      "sha256": "f68f03b4007e27504f8a1019b82e8144908d6bf3a0f674d8eed6b58a1c713685",
+      "bytes": 5321,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_component_solver_20261207_v1/test_numeric_cpu.py",
+      "destination": "implementation/historical/wp9_component_solver_20261207_v1/test_numeric_cpu.py",
+      "sha256": "63a30ac37576cac2a9811aad73bc41828a5384d2eb463d7cb855dc53b73efbd4",
+      "bytes": 2171,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/coordinator.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/coordinator.py",
+      "sha256": "c7a47bc42687f3bf680d1092486979dea3cfabebcb86e78e2d51351ffe7d2bbb",
+      "bytes": 24419,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/panels.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/panels.py",
+      "sha256": "7b2ae9b954d7aeffcf4a8c460dba5f04e6e9a9c977dd6f05ce03b8d040d0f9d1",
+      "bytes": 17566,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/report_outputs.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/report_outputs.py",
+      "sha256": "0358e5f58416619a56abc2b8c5a4fbe015fd01d022bad941141eac19a77a1fef",
+      "bytes": 16016,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/scoring.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/scoring.py",
+      "sha256": "5b4d01ec0715f5cd5461301833d25dfdcd111b1daab26a429758d75512682fd0",
+      "bytes": 10286,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/test_coordinator_cpu.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/test_coordinator_cpu.py",
+      "sha256": "9fdb8c23e850d6dd85e994f0cc0e94c27c1b0d1190902391818d5bd7d7d88f63",
+      "bytes": 14913,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/test_panels_cpu.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/test_panels_cpu.py",
+      "sha256": "20f7d8bae5be3603becd73205efb4bcb4cde386af9b987c3a272d396de55c195",
+      "bytes": 9727,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/test_report_outputs_cpu.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/test_report_outputs_cpu.py",
+      "sha256": "29310154425690cb75160db6a3618af80e4abedf5e06e44e6d046a5f3e8e60d0",
+      "bytes": 4970,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp9_prospective_val_20261207_v1/test_scoring_cpu.py",
+      "destination": "implementation/historical/wp9_prospective_val_20261207_v1/test_scoring_cpu.py",
+      "sha256": "1c9ac99b7db2fef5160520a0398175606d3df68c9fffd1d040714834e3c63cd4",
+      "bytes": 4408,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/coordinator.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/coordinator.py",
+      "sha256": "27d28fe4f674cedb4ecaa30ffb37c176afcb291ed9be97ad9f68d46f4c5e60c6",
+      "bytes": 19006,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/pooled_analysis.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/pooled_analysis.py",
+      "sha256": "0f7673ee25b2f413d955359a0921869883961bfc8d8cd36991b511ded97654cb",
+      "bytes": 35938,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/read_only_audit.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/read_only_audit.py",
+      "sha256": "68a725a5b29a5b27a5f7ee4e3168566efde67a4a76b95475809213ade855323a",
+      "bytes": 12445,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/test_coordinator_cpu.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/test_coordinator_cpu.py",
+      "sha256": "8d80a72ec11c2e50c44348994ddfbc9a00e55a81c5336c3f22fc72c049b056af",
+      "bytes": 2040,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/test_pooled_analysis_cpu.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/test_pooled_analysis_cpu.py",
+      "sha256": "6a3e1f91055badcddd93e2848ddb00bfc2ed902afc8cfb5c93eb0cab8340c32c",
+      "bytes": 8369,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/test_val_panels_cpu.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/test_val_panels_cpu.py",
+      "sha256": "eecb921241826e4b174ad4a0ef77f7ccaec47653f15aa34fe26c235959593cf8",
+      "bytes": 8865,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_pooled_catalogue_20261207_v1/val_panels.py",
+      "destination": "implementation/historical/wp10a_pooled_catalogue_20261207_v1/val_panels.py",
+      "sha256": "00f93ebb5f08bc497e3b223b34e21f77e1aaefd9df56597d49115130dbf1ccae",
+      "bytes": 12423,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/action_dial.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/action_dial.py",
+      "sha256": "2ad43dac357962c2fc849ea129491a4c30a659168bd3d2af557ee6536b5a5e15",
+      "bytes": 12760,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/analysis.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/analysis.py",
+      "sha256": "9769bb57192c6b33f795ebb015bb429008a060268324f41998bc6a9d439b2333",
+      "bytes": 41900,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/case_helpers.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/case_helpers.py",
+      "sha256": "812261ebc35f3bfa44eb33c439a4a8b511dd0d61c3f9132b854d753b078f966b",
+      "bytes": 17410,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/full_coordinator.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/full_coordinator.py",
+      "sha256": "6c878b101828efd2568b84c99172296e157d7b434831215b213b9e45e742f85f",
+      "bytes": 22880,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/phase_analysis.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/phase_analysis.py",
+      "sha256": "6fa72b4f251fdac4fd03042808e0bd6c01a948759123c1337beea165b039c372",
+      "bytes": 15871,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/pilot_coordinator.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/pilot_coordinator.py",
+      "sha256": "934d8b42e8a87699a72f3c8c53d17c5903a190a80a67baacec141cdddaf914f6",
+      "bytes": 26741,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/plot_complete_results.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/plot_complete_results.py",
+      "sha256": "ed2239bd51881c6df25666381fbab251c4091517f070ad997f4100ac00505ac5",
+      "bytes": 15333,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/plot_p2_readable.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/plot_p2_readable.py",
+      "sha256": "f11360dac272d8722783a037451ddc5867720a99332098b652e0ce7d8f8c80cc",
+      "bytes": 7195,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/publish_p2.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/publish_p2.py",
+      "sha256": "ed9813a1513e2177a29a7ee9ddd3b0f1153aca5c6023c8cb9a32328d5803e072",
+      "bytes": 9372,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/run.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/run.py",
+      "sha256": "2faea95af93452e91ad2f0c32f0346be42983b52874c87292250eedd805b4807",
+      "bytes": 56000,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_action_dial_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_action_dial_cpu.py",
+      "sha256": "ecd20ba9669a9d57bec6d2d100811c9af67c5f1881dffb6eede01ad1b90ebd93",
+      "bytes": 12001,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_analysis_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_analysis_cpu.py",
+      "sha256": "1d5496d6a6d584d31bfa1ad1666214fd9215da48c8fe1d8aca70e199873f84b5",
+      "bytes": 9312,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_full_coordinator_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_full_coordinator_cpu.py",
+      "sha256": "2e56b2e8a57a7d311a112af00c9f551e6b6b3b5b905d151728767869dd815b89",
+      "bytes": 14589,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_phase_analysis_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_phase_analysis_cpu.py",
+      "sha256": "30e25c2b4ca6a46e93eac4f6843a034e79979fce43bdd75f66eca58d6d579740",
+      "bytes": 9086,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_pilot_integration_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_pilot_integration_cpu.py",
+      "sha256": "ae6ec04b5856903db1a71269fdc374fac91eff9313cffa51707c2cab05f5519d",
+      "bytes": 15833,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_publish_p2_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_publish_p2_cpu.py",
+      "sha256": "d63f963c7e6251ad11f03f56461d17d34724ca057290e1f97d26acee4b676b18",
+      "bytes": 3629,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/test_speed_val_panels_cpu.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/test_speed_val_panels_cpu.py",
+      "sha256": "3ebcc4c9ff506be3e0fb8d465a9af5663be4e013d24f51347f1a74c4e748fc48",
+      "bytes": 8152,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_dial_20261207_v1/val_panels.py",
+      "destination": "implementation/historical/wp10_speed_dial_20261207_v1/val_panels.py",
+      "sha256": "47e534dde3aeafd95fb8192cd4cc73a96eab841ff24eb287bebfaaacefaa1c44",
+      "bytes": 13042,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10a_closed_interpretation_20261207_v1/generate.py",
+      "destination": "implementation/historical/wp10a_closed_interpretation_20261207_v1/generate.py",
+      "sha256": "a35f33e600c19c144588e890f380a2690e507bdc9613cfd6a605036d5f5286c9",
+      "bytes": 13232,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp10_speed_closed_interpretation_20261207_v1/generate.py",
+      "destination": "implementation/historical/wp10_speed_closed_interpretation_20261207_v1/generate.py",
+      "sha256": "a0e455194e5fc780124c3c9e3e877f6ac99cfb64b5f84a27da9b28e48e2b230c",
+      "bytes": 15544,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/analysis.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/analysis.py",
+      "sha256": "ad6fb7a831ebb512384ed372e70716c38ca4e025b879073c619048a7d0e3886f",
+      "bytes": 24475,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/coordinator.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/coordinator.py",
+      "sha256": "ceb5c6e91fc81b48b5df3c903362e2d532ada4470642ecebb878bc7a5f64eb67",
+      "bytes": 20402,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/panel_builder.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/panel_builder.py",
+      "sha256": "0bc92692914b0728fe9dd25c3295c1b7a15f639c293b87e3ae34e1ba273fa3f2",
+      "bytes": 17778,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/test_analysis_cpu.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/test_analysis_cpu.py",
+      "sha256": "e44786ab860af033b5fcca6b96bb0ff1569c693689f940eadcec02fec7e42918",
+      "bytes": 7994,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/test_coordinator_cpu.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/test_coordinator_cpu.py",
+      "sha256": "eeb9b2c311908ac103003bb4270cfcffdced12db12b9e2bd4a911f85179989af",
+      "bytes": 13845,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/wp11_tradeoff_confirmation_20261207_v1/test_panel_builder_cpu.py",
+      "destination": "implementation/historical/wp11_tradeoff_confirmation_20261207_v1/test_panel_builder_cpu.py",
+      "sha256": "9f1caea79e662ce0846c27407924a551503735671b7dcc8514a9f9ba19797979",
+      "bytes": 9857,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/next_plan_20261207_v1/cancel_old_full.py",
+      "destination": "implementation/historical/next_plan_20261207_v1/cancel_old_full.py",
+      "sha256": "7045b6870ca0505ac89ba30dffa85c3f6ca2b8c21eaa95ea1bfc67205101496d",
+      "bytes": 3585,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/next_plan_20261207_v1/close_center.py",
+      "destination": "implementation/historical/next_plan_20261207_v1/close_center.py",
+      "sha256": "3b017fbc1fc3b92916cf09f2272bd24d6cafea7b889abd6984d88f483388007f",
+      "bytes": 15286,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/next_plan_20261207_v1/local_supplement.py",
+      "destination": "implementation/historical/next_plan_20261207_v1/local_supplement.py",
+      "sha256": "c7975b9221edd773bddf14885b5102db6a2cc0be5594e8652737b9d655301a00",
+      "bytes": 15504,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/next_plan_20261207_v1/test_close_cpu.py",
+      "destination": "implementation/historical/next_plan_20261207_v1/test_close_cpu.py",
+      "sha256": "3b9f626ebbeb3044c788529ce4e00e37a5b64f471774247f224d7bb1fdcee2f5",
+      "bytes": 3523,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/next_plan_20261207_v1/test_local_supplement_cpu.py",
+      "destination": "implementation/historical/next_plan_20261207_v1/test_local_supplement_cpu.py",
+      "sha256": "92430433e1c04e7222fdb6fbc57cd0fc0ba6c330d0d70674c36ebef35baec511",
+      "bytes": 7805,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/localquick_original_val_report_20261207_v1/analyze.py",
+      "destination": "implementation/historical/localquick_original_val_report_20261207_v1/analyze.py",
+      "sha256": "9ed92b0581db67a05038677ec7f14b7c5c6a88bfa1666aa7ed41ef4e0fd17494",
+      "bytes": 16976,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/localquick_original_val_report_20261207_v1/test_cpu.py",
+      "destination": "implementation/historical/localquick_original_val_report_20261207_v1/test_cpu.py",
+      "sha256": "7b4f9d9b8eff313a8b880ef0bea845789d2906c57aa4b839b15722df497a84d3",
+      "bytes": 2919,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_driver_candidate_20261206_v1/case_helpers.py",
+      "destination": "implementation/historical/evaluation_statistical_driver_candidate_20261206_v1/case_helpers.py",
+      "sha256": "812261ebc35f3bfa44eb33c439a4a8b511dd0d61c3f9132b854d753b078f966b",
+      "bytes": 17410,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_driver_candidate_20261206_v1/run.py",
+      "destination": "implementation/historical/evaluation_statistical_driver_candidate_20261206_v1/run.py",
+      "sha256": "c6e526e7ab2b6dba088f75781cb8eececbb4e91ef488842122eac58cc3a22548",
+      "bytes": 56022,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_statistical_driver_candidate_20261206_v1/test_driver_cpu.py",
+      "destination": "implementation/historical/evaluation_statistical_driver_candidate_20261206_v1/test_driver_cpu.py",
+      "sha256": "8cfd68bebea82bb35adb9da462b383bc11e948d109f724e81c85dd2739d497d0",
+      "bytes": 36015,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_family_runner_20261206_v2/capture_state.py",
+      "destination": "implementation/historical/evaluation_family_runner_20261206_v2/capture_state.py",
+      "sha256": "ed01b217b37c2f7ad8d862970f5046fbc6cdb86364e084d5591b7a38c7599af1",
+      "bytes": 7283,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_family_runner_20261206_v2/run.py",
+      "destination": "implementation/historical/evaluation_family_runner_20261206_v2/run.py",
+      "sha256": "73bb186c5cc6bb6d28a02663ebb1a3da23fae02615d87571a06c6b6849cbf238",
+      "bytes": 26782,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_family_runner_20261206_v2/test_cpu.py",
+      "destination": "implementation/historical/evaluation_family_runner_20261206_v2/test_cpu.py",
+      "sha256": "bfd8eb3f4f90d131c9ce284861e65462fb9bd36a7e759ac2b8c82db9af2d1f64",
+      "bytes": 15250,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/auxiliary.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/auxiliary.py",
+      "sha256": "4bf3b6b1692c2a77400f76c57670157572148c17160208eb6a1f1a48e280a4bf",
+      "bytes": 31611,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/fair_analysis.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/fair_analysis.py",
+      "sha256": "7c9fb7b6b67e8f3c212a7ef64f7cbac9131efb51ae9d430916abefb5ea964138",
+      "bytes": 28246,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/finalizer.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/finalizer.py",
+      "sha256": "85b54df5be1a9302fb9b3017ae58a4a150efcae5ac981b24d4fa267909119731",
+      "bytes": 20364,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/integrated_report.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/integrated_report.py",
+      "sha256": "e789d7fd19576e7e84b4eed238a2b23130a2204962db457fb1458f7c1262b92b",
+      "bytes": 54055,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/main.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/main.py",
+      "sha256": "2349854158e6cf63fed72a72a3bfd087ae8f5ce46a9bb0b8704e0214a053c09c",
+      "bytes": 92606,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/raw_evaluate.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/raw_evaluate.py",
+      "sha256": "d159f70eb6fd5ae8435cccceafed637c02627f3b15617a63073bc91884841781",
+      "bytes": 4653,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/raw_helpers.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/raw_helpers.py",
+      "sha256": "4f7b12fd1be2a51d6246df262d0f504909f16ecf5dc82e7fcd62e0898a294165",
+      "bytes": 3919,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "work/evaluation_protocol_runtime_candidate_20261206_v6/test_draft_cpu.py",
+      "destination": "implementation/historical/evaluation_protocol_runtime_candidate_20261206_v6/test_draft_cpu.py",
+      "sha256": "df1ce76347e6a4eae22d7ef7cd501362c0590ea90a1afe3bd9c70d7d0974aa3a",
+      "bytes": 41824,
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "outputs/training/close_control_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/close_control_s7000.json",
+      "source_sha256": "27aa3689a3f86ae46a93c8092341c3b0a8f2df2d7c2e16b16675fded9fea9676",
+      "sha256": "05c78a1477faf89a6de3b49b8ee12d742a419e8caa1d944633f62d1d42aa4dbb",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/close_control_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/close_control_s7001.json",
+      "source_sha256": "d31c486544c7361ccd04de65633beab674a130b8a694cfc13b5e66b4c4172a41",
+      "sha256": "c1b13b373c4e22e5ceef2bbf548d3159574d9e2b39da876cc5b4309578beabc3",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/close_fast_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/close_fast_s7000.json",
+      "source_sha256": "f9e2db26f0f7c68bd23f08e6d16bcb4102f490802688db468fd01b3363cf4974",
+      "sha256": "7fabe334f6004795aa8fa033ef264431bf3b69d4ec20d17915dcf6ad0f006638",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/close_fast_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/close_fast_s7001.json",
+      "source_sha256": "728f83c540c9b1ecc8d8e82dec1966a6e7367bcd00f78dcdc7d0f2e7bc5e5e2b",
+      "sha256": "4bd2938d11702008fb4d6a2e56173c43d10aab1448ec606f7482b8fb1f2dc5f4",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/close_gentle_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/close_gentle_s7000.json",
+      "source_sha256": "09b3ebae628517c07d9d5f95de8beb3a875890b55a1effd2d5097d4a89761bb1",
+      "sha256": "24c1bc0011c620befdf408787834c7ab30dc547442c0a23c3664bc5f657d902f",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/close_gentle_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/close_gentle_s7001.json",
+      "source_sha256": "0b45146d18f570cb8af04f937d355fb40cce811cced7ad2c280c471f84dd4cec",
+      "sha256": "6200faaddb0e893158dda914a8e9c76507250350d948ab6483b637f6a619a6e6",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_control_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/open_control_s7000.json",
+      "source_sha256": "0ba987f58985050270a0209b67b3bf228b2b9fd567ec76919844480f6639154a",
+      "sha256": "a3f908d55965efbb668ac6a7fdec817de033549735d9928f7705922083b434c4",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_control_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/open_control_s7001.json",
+      "source_sha256": "854d3edbd2cbb214ac20b427691520ce5211cf6f58f60627bc80a6a58d90fe25",
+      "sha256": "aee298946b43276d2bff8ed1fb8d00d961e7310f3235a6e472f60a02acd181b2",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_fast_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/open_fast_s7000.json",
+      "source_sha256": "ad3e2616556d6fd159a886a20e28744105d8cf92bf40a6ca8fdfb210afd929e4",
+      "sha256": "60b1cbf380b55171a324bc99f5a9224375c8c12ea83f01c3518791e49a163fcc",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_fast_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/open_fast_s7001.json",
+      "source_sha256": "9930e76b92049cdf3590699af777bd15898d525fc6853af0326d912f173832bc",
+      "sha256": "753ea26f60e2da1c29fef9e1fcf642134ac77d11d06675750f42a3a0d715a672",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_gentle_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/open_gentle_s7000.json",
+      "source_sha256": "8e7ebd396351c8664a603caf53db5d088384d5ff9945ba4822cf73c0134c63d9",
+      "sha256": "bf3ae6bf1ee8d1bf7247d132a60cec80725ac33041262cb45c6b4c54aa7bbfa9",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/open_gentle_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/open_gentle_s7001.json",
+      "source_sha256": "ab8f2ad36ce1cf9f15bb663e1e74c474a2401672ae91782f2e7bb64061692749",
+      "sha256": "ac0e83efcbfd952dcacfa649ad9d19a24fc82a30ff5b6dbc917bd84067ded1f3",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_control_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_control_s7000.json",
+      "source_sha256": "5af2d7fb6606160019c888e8fca24facf4013b341a4ef3c42807b925434b8363",
+      "sha256": "88bafb8498be75c2d3c18f1fd8ba3a62de7a4f2ce057cb43b8898dfd3133b877",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_control_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_control_s7001.json",
+      "source_sha256": "aea97b02f64fa74d940b0ac3d68f137d887b1e2228cf219317b032fea542d6bc",
+      "sha256": "6714342d55135659481082309f2f374040f130df165e393d79050cf4f802a3b3",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_fast_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_fast_s7000.json",
+      "source_sha256": "3ace91a8ea476d3212968f56646cc92228d200207f7857ba3987b8bb2c9a2b83",
+      "sha256": "d0cc1466c42f15d14cbdd1795587f4b5ad3838494e0df4a45ed4c8ecdfeb8a99",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_fast_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_fast_s7001.json",
+      "source_sha256": "84d7284a102b5f369ea7f1c14da85d1ad5db1d9726d5736f3079cfb232ce525d",
+      "sha256": "0d3e075a299f7c765c1ba564460b6ecbaa71b89f06469e660fae0b483449abac",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_gentle_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_gentle_s7000.json",
+      "source_sha256": "7084e35d4ace79ec66e47714bbdd31c2261fdf98106757236f3a2748bd1c6d35",
+      "sha256": "a53e4585db0549a3bb1ac9eb44078f476447ce05a6a2290a1abaac619bb8be84",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/pick_gentle_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/pick_gentle_s7001.json",
+      "source_sha256": "004ab613496ab9b9d13fa3d58c8a654f15520c07bc4fe24e2b7d6c521d538456",
+      "sha256": "e4fb689477626df8486db31aa1a7e4ee827fa5ee4aefdc1d94b260e3f59e08c1",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_control_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/place_control_s7000.json",
+      "source_sha256": "da49f8c68ad2f716dc9be8a8e2b8821d84196b0ad4c2ad0a0577ac8a9207a695",
+      "sha256": "2331712a1caa40352dc3188822ea1b2202016f7564527f4bc97b0f0a4fb1d8f1",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_control_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/place_control_s7001.json",
+      "source_sha256": "b929aff3c6ed0b3e845cdfd8549868dc977c98cd23fb1babd041c4122bfb8e87",
+      "sha256": "d2c391bbfdbd1a01d5d1f07bab7703506f9915718bdb55b7e5c52d58f54fa2d6",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_fast_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/place_fast_s7000.json",
+      "source_sha256": "445de0541003d00e20238bf6a3d857007e0b5356fa441fa162296d76116650cc",
+      "sha256": "d3994a01f9382e3e315ce0f9108a6a3339009da6ed2e78d558d7d65f927644d2",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_fast_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/place_fast_s7001.json",
+      "source_sha256": "f25b94e0fb200221434ef49d6452950e51255d9690d2f86495bc9df355d3e25a",
+      "sha256": "03b6e00de9a51b8965a599bd46ce9219b2a9900207671b2265897e2a8c339c5c",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_gentle_s7000/arm_spec.json",
+      "destination": "configs/original_training_specs/place_gentle_s7000.json",
+      "source_sha256": "2921fc38ce0c04729f7fa4f412d056cb68fc263f796a21e4d444054eedcc3189",
+      "sha256": "abc677aecbb7b03a5f6c98a08d6794b411bd4950d63a5e05f6f8b10b48cc63b0",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    },
+    {
+      "source": "outputs/training/place_gentle_s7001/arm_spec.json",
+      "destination": "configs/original_training_specs/place_gentle_s7001.json",
+      "source_sha256": "6e38ed5cea979ca1f924c347e0a62a4441210a5ee15fe46f17f78d0e90b9d3ee",
+      "sha256": "fc0129e18f9a916a7485847eaf7c5745deeba152feb330bbb50b6d2b233c2b5d",
+      "transformation": "study-root paths replaced by ${STUDY_ROOT}; no parameter changes"
+    }
+  ],
+  "upstream_maniskill_commit": "17121e3f96e3ee3ed0c03610b17f8bc2864617af"
+}

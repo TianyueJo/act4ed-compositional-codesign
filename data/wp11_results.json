@@ -1,0 +1,509 @@
+{
+  "analysis": {
+    "B": 20000,
+    "alpha": 0.05,
+    "p_method": "bootstrap_tail_le_zero",
+    "quantile_method": "linear",
+    "seed": 2026120711
+  },
+  "candidates": [
+    "O6/P3",
+    "O4/P7"
+  ],
+  "cluster_design": {
+    "batch_sensitivity": {
+      "B": 20000,
+      "cluster_names": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "cluster_sizes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "clusters": 8,
+      "episodes": 128,
+      "estimator": "sum(resampled_cluster_endpoint_sums)/sum(resampled_cluster_episode_counts)",
+      "seed": 2026120712
+    },
+    "scene_primary": {
+      "B": 20000,
+      "cluster_names": [
+        "v3_sc3_staging_00.scene_instance.json",
+        "v3_sc3_staging_01.scene_instance.json",
+        "v3_sc3_staging_02.scene_instance.json",
+        "v3_sc3_staging_03.scene_instance.json",
+        "v3_sc3_staging_04.scene_instance.json",
+        "v3_sc3_staging_05.scene_instance.json",
+        "v3_sc3_staging_06.scene_instance.json",
+        "v3_sc3_staging_07.scene_instance.json",
+        "v3_sc3_staging_08.scene_instance.json",
+        "v3_sc3_staging_09.scene_instance.json",
+        "v3_sc3_staging_10.scene_instance.json",
+        "v3_sc3_staging_11.scene_instance.json",
+        "v3_sc3_staging_12.scene_instance.json",
+        "v3_sc3_staging_13.scene_instance.json",
+        "v3_sc3_staging_14.scene_instance.json",
+        "v3_sc3_staging_15.scene_instance.json",
+        "v3_sc3_staging_16.scene_instance.json",
+        "v3_sc3_staging_17.scene_instance.json",
+        "v3_sc3_staging_18.scene_instance.json",
+        "v3_sc3_staging_19.scene_instance.json",
+        "v3_sc3_staging_20.scene_instance.json"
+      ],
+      "cluster_sizes": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "clusters": 21,
+      "episodes": 128,
+      "estimator": "sum(resampled_cluster_endpoint_sums)/sum(resampled_cluster_episode_counts)",
+      "seed": 2026120711
+    }
+  },
+  "crossing_confirmed": false,
+  "decision": "NEITHER_DIRECTION_CONFIRMED",
+  "descriptive_grid": [
+    {
+      "C": 4511.794372558594,
+      "D": 93.0,
+      "counts": [
+        22,
+        21
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": 0.0078125,
+      "difference_scene_two_sided_95": [
+        -0.06976744186046513,
+        0.0859375
+      ],
+      "q": [
+        0.171875,
+        0.1640625
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.09448818897637795,
+          0.25384920634920605
+        ],
+        [
+          0.109375,
+          0.2230769230769231
+        ]
+      ],
+      "query_id": "D93_C4511.79437255859"
+    },
+    {
+      "C": 6040.713852596283,
+      "D": 93.0,
+      "counts": [
+        36,
+        28
+      ],
+      "denominator": 128,
+      "descriptive_only": false,
+      "difference_A_minus_B": 0.0625,
+      "difference_scene_two_sided_95": [
+        -0.015748031496062992,
+        0.14173228346456695
+      ],
+      "q": [
+        0.28125,
+        0.21875
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.20634920634920634,
+          0.36220472440944884
+        ],
+        [
+          0.15503875968992248,
+          0.2868217054263566
+        ]
+      ],
+      "query_id": "D93_C6040.71385259628"
+    },
+    {
+      "C": 8352.916269746423,
+      "D": 93.0,
+      "counts": [
+        42,
+        29
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": 0.1015625,
+      "difference_scene_two_sided_95": [
+        0.031007751937984496,
+        0.1769230769230769
+      ],
+      "q": [
+        0.328125,
+        0.2265625
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.24806201550387597,
+          0.42063492063492064
+        ],
+        [
+          0.15748031496062992,
+          0.2992125984251969
+        ]
+      ],
+      "query_id": "D93_C8352.91626974642"
+    },
+    {
+      "C": 4511.794372558594,
+      "D": 97.0,
+      "counts": [
+        25,
+        26
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": -0.0078125,
+      "difference_scene_two_sided_95": [
+        -0.09375,
+        0.07874015748031493
+      ],
+      "q": [
+        0.1953125,
+        0.203125
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.11023622047244094,
+          0.2857142857142857
+        ],
+        [
+          0.14173228346456693,
+          0.265625
+        ]
+      ],
+      "query_id": "D97_C4511.79437255859"
+    },
+    {
+      "C": 6040.713852596283,
+      "D": 97.0,
+      "counts": [
+        50,
+        38
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": 0.09375,
+      "difference_scene_two_sided_95": [
+        0.01574803149606302,
+        0.1769230769230769
+      ],
+      "q": [
+        0.390625,
+        0.296875
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.2992125984251969,
+          0.4881889763779528
+        ],
+        [
+          0.24615384615384617,
+          0.3515625
+        ]
+      ],
+      "query_id": "D97_C6040.71385259628"
+    },
+    {
+      "C": 8352.916269746423,
+      "D": 97.0,
+      "counts": [
+        64,
+        42
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": 0.171875,
+      "difference_scene_two_sided_95": [
+        0.09448818897637795,
+        0.25396825396825395
+      ],
+      "q": [
+        0.5,
+        0.328125
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.3923076923076923,
+          0.609375
+        ],
+        [
+          0.2734375,
+          0.3858267716535433
+        ]
+      ],
+      "query_id": "D97_C8352.91626974642"
+    },
+    {
+      "C": 4511.794372558594,
+      "D": 106.0,
+      "counts": [
+        32,
+        39
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": -0.0546875,
+      "difference_scene_two_sided_95": [
+        -0.14173228346456695,
+        0.031496062992125984
+      ],
+      "q": [
+        0.25,
+        0.3046875
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.1640625,
+          0.33858267716535434
+        ],
+        [
+          0.2421875,
+          0.36507936507936506
+        ]
+      ],
+      "query_id": "D106_C4511.79437255859"
+    },
+    {
+      "C": 6040.713852596283,
+      "D": 106.0,
+      "counts": [
+        59,
+        68
+      ],
+      "denominator": 128,
+      "descriptive_only": false,
+      "difference_A_minus_B": -0.0703125,
+      "difference_scene_two_sided_95": [
+        -0.15625,
+        0.015873015873015928
+      ],
+      "q": [
+        0.4609375,
+        0.53125
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.3671875,
+          0.5555555555555556
+        ],
+        [
+          0.4765625,
+          0.5891472868217055
+        ]
+      ],
+      "query_id": "D106_C6040.71385259628"
+    },
+    {
+      "C": 8352.916269746423,
+      "D": 106.0,
+      "counts": [
+        88,
+        81
+      ],
+      "denominator": 128,
+      "descriptive_only": true,
+      "difference_A_minus_B": 0.0546875,
+      "difference_scene_two_sided_95": [
+        -0.015625,
+        0.13178294573643412
+      ],
+      "q": [
+        0.6875,
+        0.6328125
+      ],
+      "q_scene_two_sided_95": [
+        [
+          0.6106870229007634,
+          0.7674418604651163
+        ],
+        [
+          0.5846153846153846,
+          0.6850393700787402
+        ]
+      ],
+      "query_id": "D106_C8352.91626974642"
+    }
+  ],
+  "input_scope": {
+    "episodes_per_combination": 128,
+    "failure_denominator_retained": true,
+    "familiar_scene_families_not_OOD": true,
+    "paired_contexts_not_bitwise_trajectories": true,
+    "physical_closure_receipt": {
+      "exact_128_per_combination": true,
+      "final_closure_path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/FINAL_CLOSURE.json",
+      "final_closure_sha256": "dcab185b975d018e810428107821a6c84f67884b0def751b876b42d1082bfa5d",
+      "smoke_excluded": true,
+      "stage_additivity_checked": true
+    },
+    "shared_context_pairs": 128,
+    "stage_additivity_rechecked_here": false,
+    "total_episodes": 256
+  },
+  "limitations": [
+    "The two combinations were selected after WP10A; this newly frozen confirmation concerns that pair, not solver selection.",
+    "Bootstrap tail P*(difference<=0) is the specified approximate primary calculation, not an exact calibrated finite-sample p-value.",
+    "Pointwise percentile intervals and tail probabilities can degenerate; zero tail frequency is not proof of zero type-I error.",
+    "Scene and process-batch bootstraps are separate sensitivity views, not independent policy-training seeds.",
+    "The nine resource queries and two hypotheses are correlated; only the two specified directional tests form the Holm family.",
+    "No old WP9/WP10A validation outcomes are loaded, merged or used to change this design."
+  ],
+  "overall": [
+    {
+      "C_sum_all_episodes": 811428.6123439074,
+      "T_sum_all_episodes": 12700.0,
+      "combination_id": "O6/P3",
+      "episodes": 128,
+      "failures": 19,
+      "label": "A",
+      "mean_C_all_episodes": 6339.286033936776,
+      "mean_T_all_episodes": 99.21875,
+      "native_success_rate": 0.8515625,
+      "native_successes": 109
+    },
+    {
+      "C_sum_all_episodes": 718504.7299298346,
+      "T_sum_all_episodes": 13327.0,
+      "combination_id": "O4/P7",
+      "episodes": 128,
+      "failures": 11,
+      "label": "B",
+      "mean_C_all_episodes": 5613.318202576833,
+      "mean_T_all_episodes": 104.1171875,
+      "native_success_rate": 0.9140625,
+      "native_successes": 117
+    }
+  ],
+  "plan_sha256": "54eecb177e447be09b07586cbaebaba600aa456f41c9c3bab7b75bf1c1b40bbd",
+  "primary_tests": [
+    {
+      "C": 6040.713852596283,
+      "D": 93.0,
+      "batch_sensitivity": {
+        "B": 20000,
+        "lower_one_sided_95": 0.0078125,
+        "nonpositive_replicates": 892,
+        "p_bootstrap_tail": 0.0446,
+        "pointwise_not_simultaneous": true,
+        "two_sided_95": [
+          0.0,
+          0.1484375
+        ]
+      },
+      "confirmed": false,
+      "denominator": 128,
+      "exact_mcnemar_sensitivity": {
+        "assumption": "Nominal sensitivity:128 initial-state pairs are exchangeable independent pairs; ignores scene/process clustering",
+        "discordant": 32,
+        "other_only": 12,
+        "p_one_sided": 0.10766357486136258,
+        "preferred_only": 20
+      },
+      "holm_adjusted_p": 0.1467,
+      "hypothesis": "H-tight",
+      "observed_difference": 0.0625,
+      "other_cid": "O4/P7",
+      "other_count": 28,
+      "preferred_cid": "O6/P3",
+      "preferred_count": 36,
+      "preferred_label": "A",
+      "scene": {
+        "B": 20000,
+        "lower_one_sided_95": -0.007578649086282691,
+        "nonpositive_replicates": 1467,
+        "p_bootstrap_tail": 0.07335,
+        "pointwise_not_simultaneous": true,
+        "two_sided_95": [
+          -0.015748031496062992,
+          0.14173228346456695
+        ]
+      }
+    },
+    {
+      "C": 6040.713852596283,
+      "D": 106.0,
+      "batch_sensitivity": {
+        "B": 20000,
+        "lower_one_sided_95": -0.0078125,
+        "nonpositive_replicates": 1633,
+        "p_bootstrap_tail": 0.08165,
+        "pointwise_not_simultaneous": true,
+        "two_sided_95": [
+          -0.0234375,
+          0.1640625
+        ]
+      },
+      "confirmed": false,
+      "denominator": 128,
+      "exact_mcnemar_sensitivity": {
+        "assumption": "Nominal sensitivity:128 initial-state pairs are exchangeable independent pairs; ignores scene/process clustering",
+        "discordant": 41,
+        "other_only": 16,
+        "p_one_sided": 0.10551179880440031,
+        "preferred_only": 25
+      },
+      "holm_adjusted_p": 0.1467,
+      "hypothesis": "H-loose",
+      "observed_difference": 0.0703125,
+      "other_cid": "O6/P3",
+      "other_count": 59,
+      "preferred_cid": "O4/P7",
+      "preferred_count": 68,
+      "preferred_label": "B",
+      "scene": {
+        "B": 20000,
+        "lower_one_sided_95": -0.007751937984496138,
+        "nonpositive_replicates": 1478,
+        "p_bootstrap_tail": 0.0739,
+        "pointwise_not_simultaneous": true,
+        "two_sided_95": [
+          -0.015873015873015928,
+          0.15625
+        ]
+      }
+    }
+  ],
+  "schema": "WP11_CONFIRMATION_RESULTS_V1"
+}

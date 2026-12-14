@@ -1,0 +1,21 @@
+{
+  "VAL_loaded_by_WP9": false,
+  "created_utc": "2026-12-07T05:17:27.136199+00:00",
+  "files": {
+    "FROZEN_CHOICES.json": "a63f435c1e221b83edb58f387011145e35c543241973d5ce8a97ba0a06c7ca28"
+  },
+  "phase": "TRAIN_CHOICES_FROZEN_BEFORE_CURRENT_WP9_VAL_LOAD",
+  "plan_sha256": "2e6e0129eaa1bc6033317fc8da5341658d5e98962283bfafbea605a95d6c7d39",
+  "source_sha256": {
+    "close_experiment.py": "6cbc2b2f98c0ab384c19a27161ab9007c7c3b156e4566d12e9dbb19585cbd4f8",
+    "complete_pipeline.py": "5b2997cd7b2ea8b7fa9798534a9634d52e1996797b057b0aab22f09d860c93eb",
+    "data_adapter.py": "3216d19e613537c37a3d61db6241fbd46dd90053f58b9224cf643bb176fe43a3",
+    "numeric_experiments.py": "26b434db78f9622037d7211be05389503494b9cdb907bf30a7135d4c54f2aa88",
+    "run_local.py": "60b576f689c3e8583a1484dd810da212f91bdb1c1e45af530350c152fcba1873",
+    "solver_core.py": "aec3e22e53055ce218b8e728e54298763fc3407316a2d7fe16a9b7d8d9a15963",
+    "test_close_experiment_cpu.py": "5b3d6b9096f73d42362e5720b5a3c12cf4ae8232e4c36067cf208376a4571b50",
+    "test_cpu.py": "c71b68738b84a40d78acc6eda04cada934508c2607cbe76ac9ac529f149f5b72",
+    "test_data_adapter_cpu.py": "f68f03b4007e27504f8a1019b82e8144908d6bf3a0f674d8eed6b58a1c713685",
+    "test_numeric_cpu.py": "63a30ac37576cac2a9811aad73bc41828a5384d2eb463d7cb855dc53b73efbd4"
+  }
+}

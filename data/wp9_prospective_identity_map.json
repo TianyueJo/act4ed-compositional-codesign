@@ -1,0 +1,29 @@
+{
+  "7000": {
+    "O1/P1": "open_original|pick_original",
+    "O1/P2": "open_original|pick_control_s7000",
+    "O1/P4": "open_original|pick_gentle_s7000",
+    "O2/P1": "open_control_s7000|pick_original",
+    "O2/P2": "open_control_s7000|pick_control_s7000",
+    "O2/P3": "open_control_s7000|pick_fast_s7000",
+    "O2/P4": "open_control_s7000|pick_gentle_s7000",
+    "O3/P1": "open_fast_s7000|pick_original",
+    "O3/P3": "open_fast_s7000|pick_fast_s7000",
+    "O4/P1": "open_gentle_s7000|pick_original",
+    "O4/P2": "open_gentle_s7000|pick_control_s7000",
+    "O4/P4": "open_gentle_s7000|pick_gentle_s7000"
+  },
+  "7001": {
+    "O1/P1": "open_original|pick_original",
+    "O1/P2": "open_original|pick_control_s7001",
+    "O1/P3": "open_original|pick_fast_s7001",
+    "O1/P4": "open_original|pick_gentle_s7001",
+    "O2/P1": "open_control_s7001|pick_original",
+    "O3/P1": "open_fast_s7001|pick_original",
+    "O3/P2": "open_fast_s7001|pick_control_s7001",
+    "O3/P3": "open_fast_s7001|pick_fast_s7001",
+    "O3/P4": "open_fast_s7001|pick_gentle_s7001",
+    "O4/P2": "open_gentle_s7001|pick_control_s7001",
+    "O4/P3": "open_gentle_s7001|pick_fast_s7001"
+  }
+}

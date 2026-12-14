@@ -1,0 +1,27 @@
+{
+  "VAL_panels_or_tasks_created": false,
+  "analysis_sha256": "9769bb57192c6b33f795ebb015bb429008a060268324f41998bc6a9d439b2333",
+  "created_utc": "2026-12-07T08:11:26.263564+00:00",
+  "inputs": {
+    "study:///outputs/wp10_speed_dial_20261207_v1/P2_LIBRARY.json": "3d1f22d9a82068caaa7e295dd706ae4ca376c4b72a80a7c8adafa2904dd92547",
+    "study:///outputs/wp10_speed_dial_20261207_v1/P2_NATIVE_ROWS.json": "908c838aee21f365bd1eb69925d217266f9e6e18ed7b0990a55fa07f0517aa2b",
+    "study:///outputs/wp10_speed_dial_20261207_v1/P3_CHAIN_ROWS.json": "e7bab5d5fda62d4a746d173196088469ec2252cf19d6c6d575b08d9177f114ea",
+    "study:///outputs/wp10_speed_dial_20261207_v1/P3_GRAPH.json": "af0ecea17e5d149c2826d8ddbf269600e1912a3abc126e1c57c90daa2334d27c"
+  },
+  "plan_full_sha256": "893cd9066417299e1644b6cf62f33238b8d37534f9b6ac4fbf4b0890c98ee611",
+  "protocol": "wp10-P4-TRAIN-only-rules-v1",
+  "rules": {
+    "Holm_directional_family_max": 20,
+    "TRAIN_only": true,
+    "bootstrap_B": 2000,
+    "freeze_before_any_VAL_panel_or_task": true,
+    "max_switch_pairs": 10,
+    "query_resources": "Successful TRAIN chains: duration quantiles .2/.5/.8; contact .5/.9/unlimited",
+    "rules": "Frozen analysis.freeze_analysis",
+    "threshold_levels": [
+      0.5,
+      0.75,
+      0.9
+    ]
+  }
+}

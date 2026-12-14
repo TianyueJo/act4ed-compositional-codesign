@@ -1,0 +1,83 @@
+{
+  "anonymous_order": [
+    "original",
+    "continue_s7000",
+    "fast_s7000",
+    "gentle_s7000",
+    "continue_s7001",
+    "fast_s7001",
+    "gentle_s7001"
+  ],
+  "batches": 4,
+  "budget_source_rule": "Use the nine numerical budgets of lowest ordered source seed7000 WP9 frozen grid; seed7001 uses different D and is not silently mixed. No new quantile fitting.",
+  "candidate_selection_rule": {
+    "cap_conflict": "Reserve fixed controls,2tier2 crossseed test pairs and tier3 M0; if provisional union>8 remove lowest-frequency optional tier1 candidates first (anonymous reverse tie); retain explicit unscorable labels for unmeasured selected routes. Never silently restrict/reselect recommendations to VAL coverage.",
+    "fixed_controls": [
+      "O1/P1",
+      "highest mean measured TRAIN q across nine distinct queries; tie anonymous ID"
+    ],
+    "tier1": "up to4 distinct K1 functional/dual recommendations, descending label frequency then anonymous ID",
+    "tier2": "ensure at least2 crossseed previously unmeasured pairs; descending mean K1 q on nine distinct resource queries then anonymous ID",
+    "tier3": "add most frequent distinct M0 recommendation"
+  },
+  "common_new_val_seeds": [
+    107000,
+    108000,
+    109000,
+    110000
+  ],
+  "control_cap": 204800,
+  "created_utc": "2026-12-07T06:55:52.466829+00:00",
+  "episodes_per_candidate": 64,
+  "execution_amendments": [
+    "Literal1-episode smoke incompatible with immutable16-lane fresh evaluator; use first16-lane batch of first chosen unseen crossseed pair as bounded smoke and count it within planned64, reuse outcomes only after all routing frozen.",
+    "Eight-candidate cap precedence explicitly resolves possible4+2+1+2=9 nominal tier sum.",
+    "Old WP9 seed grids differ; use seed7000 by deterministic identity not performance.",
+    "New VAL config pool excludes old192 and newly completedWP9 64; no panel creation until FROZEN_CHOICES exists.",
+    "Accounting uses same immutable rawdriver/environment counters and a new finite reservation/provenance scope, no old budget borrowed."
+  ],
+  "front_p": [
+    0.5,
+    0.75,
+    0.9
+  ],
+  "frozen_budget_source_sha256": "0f2394fe49ab0c3920281bc005b427b04a9c2551a4482b6abcc530fcc65c166f",
+  "horizon": 400,
+  "known_VAL_scene_family_not_new_scene_OOD": true,
+  "max_validation_candidates": 8,
+  "num_envs": 16,
+  "old_and_new_WP9_VAL_scores_excluded_from_model_and_choice": true,
+  "old_choices_sha256": "a63f435c1e221b83edb58f387011145e35c543241973d5ce8a97ba0a06c7ca28",
+  "optimizer_updates": 0,
+  "physical_or_pooled_model_results_before_PLAN": false,
+  "primary_p": [
+    0.5,
+    0.75
+  ],
+  "protocol": "wp10a-pooled-catalogue-v1",
+  "raw_lane_tick_cap_separate": 24576,
+  "scope": "Pool Original+7000/7001 Continue/Fast/Gentle per module,49pairs; TRAIN-only selection then new64 validation max8pairs",
+  "selection_uses_only_original_TRAIN": true,
+  "source_pins": {
+    "study:///work/evaluation_protocol_runtime_candidate_20261206_v6/main.py": "2349854158e6cf63fed72a72a3bfd087ae8f5ce46a9bb0b8704e0214a053c09c",
+    "study:///work/wp9_component_solver_20261207_v1/data_adapter.py": "3216d19e613537c37a3d61db6241fbd46dd90053f58b9224cf643bb176fe43a3",
+    "study:///work/wp9_component_solver_20261207_v1/numeric_experiments.py": "26b434db78f9622037d7211be05389503494b9cdb907bf30a7135d4c54f2aa88",
+    "study:///work/wp9_component_solver_20261207_v1/run_local.py": "60b576f689c3e8583a1484dd810da212f91bdb1c1e45af530350c152fcba1873",
+    "study:///work/wp9_component_solver_20261207_v1/solver_core.py": "aec3e22e53055ce218b8e728e54298763fc3407316a2d7fe16a9b7d8d9a15963",
+    "study:///work/wp9_prospective_val_20261207_v1/coordinator.py": "c7a47bc42687f3bf680d1092486979dea3cfabebcb86e78e2d51351ffe7d2bbb"
+  },
+  "statistics": {
+    "bootstrap_B": 2000,
+    "fixed_control": "average over nine distinct resources per initial-state, paired scenecluster95",
+    "missing": "unscorable/null, neverzero or available-only adaptive mean",
+    "primary": "crossseed-unmeasured perpair and pooled descriptive MAE(K1)-MAE(M0),nine distinct budget points",
+    "primary_unit": "scene-cluster paired resampling over shared64 initializations; pooled implementations not independent training replicates",
+    "regret": "retrospective best among tested atmost8 only; not49pair oracle",
+    "relative_mae_claim": "lower MAE does not imply absolute accuracy; report MAE/calibration/errors",
+    "rng_seed": 91071000,
+    "selected_vs_original": "pointwise95 paired scenecluster intervals, all frozen query labels retained"
+  },
+  "training": 0,
+  "user_plan_sha256": "f4741293f9aa366cdd6ef25819abbdb60c53c33a94684159a412b253928883ac",
+  "user_priority": "WP10A before speed-dial backup; complete already running WP9"
+}

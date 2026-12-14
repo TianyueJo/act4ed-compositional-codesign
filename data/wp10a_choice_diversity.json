@@ -1,0 +1,40 @@
+{
+  "K1_distinct": 6,
+  "M0_distinct": 5,
+  "comparison_qualification": "Each source has nine resources and p.5/.75 plus dual; seed7001 numerical D differs. This is descriptive, not identical-query matched improvement.",
+  "pooled_implementations_are_not_independent_training_replicates": true,
+  "prior_separate_WP9_TRAIN_choices": {
+    "7000": {
+      "counts": {
+        "K1": {
+          "dual_distinct": 6,
+          "functional_and_dual_distinct": 6,
+          "functional_distinct": 3
+        },
+        "M0": {
+          "dual_distinct": 7,
+          "functional_and_dual_distinct": 7,
+          "functional_distinct": 1
+        }
+      },
+      "numeric_budgets_seed": 7000,
+      "source_best_K": 1
+    },
+    "7001": {
+      "counts": {
+        "K1": {
+          "dual_distinct": 6,
+          "functional_and_dual_distinct": 6,
+          "functional_distinct": 3
+        },
+        "M0": {
+          "dual_distinct": 3,
+          "functional_and_dual_distinct": 3,
+          "functional_distinct": 1
+        }
+      },
+      "numeric_budgets_seed": 7001,
+      "source_best_K": 3
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=62"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-codesign"
+version = "1.0.0"
+description = "Finite empirical skill composition and offline ACT4ED experiment reproduction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "matplotlib>=3.7,<4"]
+authors = [{name = "Tianyue Zhou"}]
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/TianyueJo/act4ed-compositional-codesign"
+
+[project.optional-dependencies]
+stats = ["scipy>=1.10"]
+
+[project.scripts]
+skill-codesign = "skill_codesign.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["skill_codesign", "skill_codesign.*"]

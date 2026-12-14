@@ -1,0 +1,672 @@
+{
+  "schema": "act4ed-offline-reproduction-v1",
+  "verified_evidence_files": 131,
+  "e1": [
+    {
+      "seed": 7000,
+      "model": "M0",
+      "grid_mae": 0.10525962829589844,
+      "query_mae": 0.14861551920572916,
+      "grid_points": 400,
+      "separate_queries": 9,
+      "all_16_combinations_previously_measured": true
+    },
+    {
+      "seed": 7000,
+      "model": "K1",
+      "grid_mae": 0.04357285325511594,
+      "query_mae": 0.05739982298106323,
+      "grid_points": 400,
+      "separate_queries": 9,
+      "all_16_combinations_previously_measured": true,
+      "stored_paired_difference_95": [
+        0.01815075949133281,
+        0.1679034388294647
+      ]
+    },
+    {
+      "seed": 7001,
+      "model": "M0",
+      "grid_mae": 0.09269054412841797,
+      "query_mae": 0.1314510769314236,
+      "grid_points": 400,
+      "separate_queries": 9,
+      "all_16_combinations_previously_measured": true
+    },
+    {
+      "seed": 7001,
+      "model": "K1",
+      "grid_mae": 0.04156969985592046,
+      "query_mae": 0.06309032041112331,
+      "grid_points": 400,
+      "separate_queries": 9,
+      "all_16_combinations_previously_measured": true,
+      "stored_paired_difference_95": [
+        0.019311376140482055,
+        0.15593977181139937
+      ]
+    }
+  ],
+  "close": [
+    {
+      "model": "nativeK1",
+      "query_id": "D0_C0",
+      "D": 548,
+      "C": 9604.674575150013,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.12420654296875,
+      "hits": 12,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "nativeK1",
+      "query_id": "D0_C1",
+      "D": 548,
+      "C": 14790.683506965637,
+      "candidate": "C1",
+      "label": "Original",
+      "predicted_q": 0.1490478515625,
+      "hits": 8,
+      "n": 64,
+      "matches_validation_best": false,
+      "regret": 0.140625,
+      "retrospective": true
+    },
+    {
+      "model": "nativeK1",
+      "query_id": "D0_C2",
+      "D": 548,
+      "C": 17111.73706150055,
+      "candidate": "C1",
+      "label": "Original",
+      "predicted_q": 0.16302490234375,
+      "hits": 9,
+      "n": 64,
+      "matches_validation_best": false,
+      "regret": 0.125,
+      "retrospective": true
+    },
+    {
+      "model": "nativeK1",
+      "query_id": "D1_C0",
+      "D": 5000,
+      "C": 9604.674575150013,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.13909912109375,
+      "hits": 13,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "nativeK1",
+      "query_id": "D1_C1",
+      "D": 5000,
+      "C": 14790.683506965637,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.18701171875,
+      "hits": 18,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "nativeK1",
+      "query_id": "D1_C2",
+      "D": 5000,
+      "C": 17111.73706150055,
+      "candidate": "C1",
+      "label": "Original",
+      "predicted_q": 0.21356201171875,
+      "hits": 12,
+      "n": 64,
+      "matches_validation_best": false,
+      "regret": 0.09375,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D0_C0",
+      "D": 548,
+      "C": 9604.674575150013,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.14682904411764705,
+      "hits": 12,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D0_C1",
+      "D": 548,
+      "C": 14790.683506965637,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.16681985294117646,
+      "hits": 17,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D0_C2",
+      "D": 548,
+      "C": 17111.73706150055,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.1762408088235294,
+      "hits": 17,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D1_C0",
+      "D": 5000,
+      "C": 9604.674575150013,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.16015625,
+      "hits": 13,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D1_C1",
+      "D": 5000,
+      "C": 14790.683506965637,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.21415441176470587,
+      "hits": 18,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    },
+    {
+      "model": "chainK1",
+      "query_id": "D1_C2",
+      "D": 5000,
+      "C": 17111.73706150055,
+      "candidate": "C4",
+      "label": "Gentle",
+      "predicted_q": 0.23621323529411764,
+      "hits": 18,
+      "n": 64,
+      "matches_validation_best": true,
+      "regret": 0.0,
+      "retrospective": true
+    }
+  ],
+  "pooled": {
+    "predicted_combinations": 49,
+    "measured_TRAIN_combinations": 31,
+    "validation_combinations": 7,
+    "n_per_validation_combination": 64,
+    "refitted_same_empirical_TRAIN_pools": true,
+    "recomputed_argmax_or_abstention_labels": 54,
+    "stored_unmeasured_pair_mae_contrast": {
+      "common_candidates": [
+        "O2/P6",
+        "O4/P7",
+        "O6/P3"
+      ],
+      "conditional_scene95": [
+        -0.03447595994726429,
+        0.10911800819727141
+      ],
+      "denominator": 3,
+      "difference": 0.06306377424481698,
+      "status": "DESCRIPTIVE_IMPLEMENTATION_AVERAGE"
+    },
+    "status_counts": {
+      "SCORED": 21,
+      "ABSTAIN": 29,
+      "UNSCORABLE": 4
+    }
+  },
+  "prospective": {
+    "7000": {
+      "subjects": 12,
+      "episodes_per_subject": 64,
+      "label_counts": {
+        "ABSTAIN": 44,
+        "SCORED": 82
+      }
+    },
+    "7001": {
+      "subjects": 11,
+      "episodes_per_subject": 64,
+      "label_counts": {
+        "ABSTAIN": 54,
+        "SCORED": 108
+      }
+    }
+  },
+  "confirmation": {
+    "episodes_per_combination": 128,
+    "crossing_confirmed": false,
+    "primary": [
+      {
+        "D": 93.0,
+        "C": 6040.713852596283,
+        "preferred_count": 36,
+        "other_count": 28,
+        "difference": 0.0625,
+        "stored_Holm_p": 0.1467
+      },
+      {
+        "D": 106.0,
+        "C": 6040.713852596283,
+        "preferred_count": 68,
+        "other_count": 59,
+        "difference": 0.0703125,
+        "stored_Holm_p": 0.1467
+      }
+    ],
+    "note": "Counts recomputed; hypothesis choices and stored cluster statistics are unchanged."
+  },
+  "theory": {
+    "status": "PASS_EXACT_FINITE_EXAMPLES",
+    "counterexample": {
+      "native_A0_success": "1",
+      "native_A1_success": "1",
+      "native_B_uniform_success": "1/2",
+      "true_A0_then_B": "1",
+      "true_A1_then_B": "0",
+      "independent_native_product_both": "1/2",
+      "native_profile_equal_checks": [
+        {
+          "D": 0,
+          "C": 0,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 0,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 0,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 0,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 0,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 1,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 1,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 1,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 1,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 0,
+          "C": 1,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 0,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 0,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 0,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 0,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 0,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 1,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 1,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 1,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 1,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 1,
+          "C": 1,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 0,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 0,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 0,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 0,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 0,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 1,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 1,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 1,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 1,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 2,
+          "C": 1,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 0,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 0,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 0,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 0,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 0,
+          "p_min": "1",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 1,
+          "p_min": "0",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 1,
+          "p_min": "1/4",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 1,
+          "p_min": "1/2",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 1,
+          "p_min": "3/4",
+          "same": true
+        },
+        {
+          "D": 3,
+          "C": 1,
+          "p_min": "1",
+          "same": true
+        }
+      ],
+      "scope": "Fixed-reference average profiles lose interface information; this does not refute all Boolean co-design."
+    },
+    "conditional_product": {
+      "p_A": "3/4",
+      "p_B_uniform_conditional_lower": "1/2",
+      "B_by_handoff": {
+        "0": "1",
+        "1": "1/2"
+      },
+      "product_lower_bound": "3/8",
+      "actual_budget_success": "1/2",
+      "incorrect_native_reference_product": "9/16",
+      "resource_budget_A": [
+        1,
+        1
+      ],
+      "resource_budget_B": [
+        1,
+        1
+      ],
+      "resource_budget_sum": [
+        2,
+        2
+      ],
+      "failure_resource_law": [
+        {
+          "T": "2",
+          "C": "2",
+          "state": 0,
+          "probability": "1/4"
+        },
+        {
+          "T": "2",
+          "C": "2",
+          "state": 1,
+          "probability": "1/4"
+        },
+        {
+          "T": "2",
+          "C": "3",
+          "state": null,
+          "probability": "1/4"
+        },
+        {
+          "T": "4",
+          "C": "5",
+          "state": null,
+          "probability": "1/4"
+        }
+      ],
+      "unit_checks": [
+        {
+          "kernel": "A",
+          "state": 0,
+          "left": true,
+          "right": true
+        },
+        {
+          "kernel": "A",
+          "state": 1,
+          "left": true,
+          "right": true
+        },
+        {
+          "kernel": "B",
+          "state": 0,
+          "left": true,
+          "right": true
+        },
+        {
+          "kernel": "B",
+          "state": 1,
+          "left": true,
+          "right": true
+        },
+        {
+          "kernel": "C",
+          "state": 0,
+          "left": true,
+          "right": true
+        },
+        {
+          "kernel": "C",
+          "state": 1,
+          "left": true,
+          "right": true
+        }
+      ],
+      "associativity_exact": true,
+      "three_stage_law": [
+        {
+          "T": "2",
+          "C": "3",
+          "state": null,
+          "probability": "1/4"
+        },
+        {
+          "T": "3",
+          "C": "2",
+          "state": 0,
+          "probability": "1/8"
+        },
+        {
+          "T": "3",
+          "C": "2",
+          "state": 1,
+          "probability": "1/8"
+        },
+        {
+          "T": "3",
+          "C": "2",
+          "state": null,
+          "probability": "1/4"
+        },
+        {
+          "T": "4",
+          "C": "5",
+          "state": null,
+          "probability": "1/4"
+        }
+      ],
+      "three_stage_success": "1/4",
+      "independence_assumed": false
+    },
+    "limitations": [
+      "Finite examples are not ManiSkill evidence or a new theorem.",
+      "Uniform conditional contracts require justification over all allowed handoffs.",
+      "Class-average empirical Bernoulli bounds are not state-uniform contracts."
+    ]
+  },
+  "simulation_transitions": 0,
+  "optimizer_updates": 0,
+  "uncertainty": "Historical frozen statistics are copied, not refitted or re-tested."
+}

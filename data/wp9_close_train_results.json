@@ -1,0 +1,785 @@
+{
+  "E0_receipt_sha256": "1fc751187a1ef6ff9ac3c25531e4f610776f1bc9e61bd7e3852a5b55279d34f9",
+  "adapter_sha256": "3216d19e613537c37a3d61db6241fbd46dd90053f58b9224cf643bb176fe43a3",
+  "banks": {
+    "C1": {
+      "actual_entry_n": 22,
+      "bin_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "candidate_K1_fallback": true,
+      "fallback_bins": [
+        0,
+        1,
+        2
+      ],
+      "fallback_reasons": [
+        "any_nominal_bin_below_eight",
+        "candidate_has_missing_opening"
+      ],
+      "missing_opening_n": 22,
+      "native_n": 64,
+      "zero_action_entry_n": 0
+    },
+    "C2": {
+      "actual_entry_n": 14,
+      "bin_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "candidate_K1_fallback": true,
+      "fallback_bins": [
+        0,
+        1,
+        2
+      ],
+      "fallback_reasons": [
+        "any_nominal_bin_below_eight",
+        "candidate_has_missing_opening"
+      ],
+      "missing_opening_n": 14,
+      "native_n": 64,
+      "zero_action_entry_n": 0
+    },
+    "C3": {
+      "actual_entry_n": 25,
+      "bin_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "candidate_K1_fallback": true,
+      "fallback_bins": [
+        0,
+        1,
+        2
+      ],
+      "fallback_reasons": [
+        "any_nominal_bin_below_eight",
+        "candidate_has_missing_opening"
+      ],
+      "missing_opening_n": 25,
+      "native_n": 64,
+      "zero_action_entry_n": 0
+    },
+    "C4": {
+      "actual_entry_n": 17,
+      "bin_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "candidate_K1_fallback": true,
+      "fallback_bins": [
+        0,
+        1,
+        2
+      ],
+      "fallback_reasons": [
+        "any_nominal_bin_below_eight",
+        "candidate_has_missing_opening"
+      ],
+      "missing_opening_n": 17,
+      "native_n": 64,
+      "zero_action_entry_n": 0
+    }
+  },
+  "choices": [
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.12420654296875,
+      "query_id": "D0_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C1",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.1490478515625,
+      "query_id": "D0_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C1"
+      ]
+    },
+    {
+      "candidate": "C1",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.16302490234375,
+      "query_id": "D0_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C1"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.13909912109375,
+      "query_id": "D1_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.18701171875,
+      "query_id": "D1_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C1",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "nativeK1",
+      "predicted_q": 0.21356201171875,
+      "query_id": "D1_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C1"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.14682904411764705,
+      "query_id": "D0_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.16681985294117646,
+      "query_id": "D0_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.1762408088235294,
+      "query_id": "D0_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.16015625,
+      "query_id": "D1_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.21415441176470587,
+      "query_id": "D1_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK1",
+      "predicted_q": 0.23621323529411764,
+      "query_id": "D1_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.14682904411764705,
+      "query_id": "D0_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.16681985294117646,
+      "query_id": "D0_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.1762408088235294,
+      "query_id": "D0_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.16015625,
+      "query_id": "D1_C0",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.21415441176470587,
+      "query_id": "D1_C1",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    },
+    {
+      "candidate": "C4",
+      "functional_objective": "maximize_joint_success_at_fixed_resource_budget",
+      "model": "chainK3",
+      "predicted_q": 0.23621323529411764,
+      "query_id": "D1_C2",
+      "tie_rule": "ascending_anonymous_id",
+      "tied_candidates": [
+        "C4"
+      ]
+    }
+  ],
+  "config_amendment_sha256": "ec83972f7fdf4d796b34b964feb93af6041329dd78e72cd21320afb35ab26cad",
+  "data_cache_path": "study:///outputs/wp9_component_solver_20261207_v1/train_cache/close_train_s7000.json",
+  "data_cache_sha256": "20d55a1b13530662d2f3b35a2e602c03be66129b826fe77e3e3b9810eed89379",
+  "frozen_query_sha256": "c4f2e7d0d037e6cfc833e78c8b76d6bd8bdf0bc384903890fc1103e2196c20ef",
+  "new_environment_interactions": 0,
+  "new_policy_inference": 0,
+  "new_updates": 0,
+  "opening_classification": {
+    "K3_cutpoints": null,
+    "boundary_rule": "bisect_right",
+    "missing_opening": "candidate_K1_fallback; missing input to another candidate also resolves to its K1",
+    "n_min": 8,
+    "observed_entry_openings": 0,
+    "quantile_method": "linear_(n-1)*p",
+    "sparse_bin_rule": "any candidate bin below eight falls back the entire candidate to K1"
+  },
+  "predictions": {
+    "chainK1": {
+      "C1": {
+        "TRAIN_actual_q": [
+          0.0625,
+          0.09375,
+          0.125,
+          0.078125,
+          0.140625,
+          0.203125
+        ],
+        "all_path_mean_c": 19079.713806878513,
+        "all_path_mean_t": 499.31569602272646,
+        "bank_uses": {
+          "chainK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.11736505681818182,
+          0.14080255681818182,
+          0.1534090909090909,
+          0.12659801136363635,
+          0.17755681818181818,
+          0.19975142045454544
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.24928977272727273
+      },
+      "C2": {
+        "TRAIN_actual_q": [
+          0.03125,
+          0.09375,
+          0.09375,
+          0.046875,
+          0.125,
+          0.125
+        ],
+        "all_path_mean_c": 19650.101681894317,
+        "all_path_mean_t": 504.159040178572,
+        "bank_uses": {
+          "chainK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.08035714285714286,
+          0.11858258928571429,
+          0.13030133928571427,
+          0.08733258928571429,
+          0.14787946428571427,
+          0.17131696428571427
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.21763392857142858
+      },
+      "C3": {
+        "TRAIN_actual_q": [
+          0.046875,
+          0.046875,
+          0.0625,
+          0.046875,
+          0.078125,
+          0.09375
+        ],
+        "all_path_mean_c": 20110.051375958254,
+        "all_path_mean_t": 508.41421874999884,
+        "bank_uses": {
+          "chainK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.04546875,
+          0.0659375,
+          0.07171875,
+          0.0490625,
+          0.08265625,
+          0.09515625
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.121875
+      },
+      "C4": {
+        "TRAIN_actual_q": [
+          0.15625,
+          0.171875,
+          0.171875,
+          0.15625,
+          0.203125,
+          0.21875
+        ],
+        "all_path_mean_c": 18709.13153290661,
+        "all_path_mean_t": 494.03010110294224,
+        "bank_uses": {
+          "chainK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.14682904411764705,
+          0.16681985294117646,
+          0.1762408088235294,
+          0.16015625,
+          0.21415441176470587,
+          0.23621323529411764
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.2867647058823529
+      }
+    },
+    "chainK3": {
+      "C1": {
+        "TRAIN_actual_q": [
+          0.0625,
+          0.09375,
+          0.125,
+          0.078125,
+          0.140625,
+          0.203125
+        ],
+        "all_path_mean_c": 19079.713806878513,
+        "all_path_mean_t": 499.31569602272646,
+        "bank_uses": {
+          "missing_opening_fallback_K1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.11736505681818182,
+          0.14080255681818182,
+          0.1534090909090909,
+          0.12659801136363635,
+          0.17755681818181818,
+          0.19975142045454544
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.24928977272727273
+      },
+      "C2": {
+        "TRAIN_actual_q": [
+          0.03125,
+          0.09375,
+          0.09375,
+          0.046875,
+          0.125,
+          0.125
+        ],
+        "all_path_mean_c": 19650.101681894317,
+        "all_path_mean_t": 504.159040178572,
+        "bank_uses": {
+          "missing_opening_fallback_K1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.08035714285714286,
+          0.11858258928571429,
+          0.13030133928571427,
+          0.08733258928571429,
+          0.14787946428571427,
+          0.17131696428571427
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.21763392857142858
+      },
+      "C3": {
+        "TRAIN_actual_q": [
+          0.046875,
+          0.046875,
+          0.0625,
+          0.046875,
+          0.078125,
+          0.09375
+        ],
+        "all_path_mean_c": 20110.051375958254,
+        "all_path_mean_t": 508.41421874999884,
+        "bank_uses": {
+          "missing_opening_fallback_K1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.04546875,
+          0.0659375,
+          0.07171875,
+          0.0490625,
+          0.08265625,
+          0.09515625
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.121875
+      },
+      "C4": {
+        "TRAIN_actual_q": [
+          0.15625,
+          0.171875,
+          0.171875,
+          0.15625,
+          0.203125,
+          0.21875
+        ],
+        "all_path_mean_c": 18709.13153290661,
+        "all_path_mean_t": 494.03010110294224,
+        "bank_uses": {
+          "missing_opening_fallback_K1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.14682904411764705,
+          0.16681985294117646,
+          0.1762408088235294,
+          0.16015625,
+          0.21415441176470587,
+          0.23621323529411764
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.2867647058823529
+      }
+    },
+    "nativeK1": {
+      "C1": {
+        "TRAIN_actual_q": [
+          0.0625,
+          0.09375,
+          0.125,
+          0.078125,
+          0.140625,
+          0.203125
+        ],
+        "all_path_mean_c": 19019.12555455626,
+        "all_path_mean_t": 498.0142822265625,
+        "bank_uses": {
+          "nativeK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.10528564453125,
+          0.1490478515625,
+          0.16302490234375,
+          0.11444091796875,
+          0.18536376953125,
+          0.21356201171875
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.2713623046875
+      },
+      "C2": {
+        "TRAIN_actual_q": [
+          0.03125,
+          0.09375,
+          0.09375,
+          0.046875,
+          0.125,
+          0.125
+        ],
+        "all_path_mean_c": 19339.400512566488,
+        "all_path_mean_t": 497.647705078125,
+        "bank_uses": {
+          "nativeK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.08197021484375,
+          0.1456298828125,
+          0.1591796875,
+          0.08966064453125,
+          0.1826171875,
+          0.211669921875
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.276123046875
+      },
+      "C3": {
+        "TRAIN_actual_q": [
+          0.046875,
+          0.046875,
+          0.0625,
+          0.046875,
+          0.078125,
+          0.09375
+        ],
+        "all_path_mean_c": 19034.635702216343,
+        "all_path_mean_t": 498.352294921875,
+        "bank_uses": {
+          "nativeK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.11322021484375,
+          0.14495849609375,
+          0.15740966796875,
+          0.1224365234375,
+          0.180908203125,
+          0.20440673828125
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.257080078125
+      },
+      "C4": {
+        "TRAIN_actual_q": [
+          0.15625,
+          0.171875,
+          0.171875,
+          0.15625,
+          0.203125,
+          0.21875
+        ],
+        "all_path_mean_c": 18821.41511285033,
+        "all_path_mean_t": 499.1854248046875,
+        "bank_uses": {
+          "nativeK1": 78
+        },
+        "failure_costs_retained": true,
+        "prefix_n": 256,
+        "q": [
+          0.12420654296875,
+          0.14422607421875,
+          0.1527099609375,
+          0.13909912109375,
+          0.18701171875,
+          0.20770263671875
+        ],
+        "status": "COMPLETE_EMPIRICAL_PRODUCT_MODEL",
+        "success_probability": 0.2523193359375
+      }
+    }
+  },
+  "prefix_bound": {
+    "bootstrap_elapsed_seconds": 0.0899615278467536,
+    "bootstrap_replicates": 1000,
+    "completed_before_trim": 1000,
+    "configuration_clusters": 16,
+    "events": {
+      "D0_C0": {
+        "approximate_cluster95_upper": 0.3046875,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.171875,
+        "event_count": 44,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.21541369027305707
+      },
+      "D0_C1": {
+        "approximate_cluster95_upper": 0.3671875,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.21875,
+        "event_count": 56,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.2655431998953891
+      },
+      "D0_C2": {
+        "approximate_cluster95_upper": 0.3830078124999998,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.23046875,
+        "event_count": 59,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.2779449873379082
+      },
+      "D1_C0": {
+        "approximate_cluster95_upper": 0.3125,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.1796875,
+        "event_count": 46,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.22383230565149131
+      },
+      "D1_C1": {
+        "approximate_cluster95_upper": 0.37890625,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.23046875,
+        "event_count": 59,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.2779449873379082
+      },
+      "D1_C2": {
+        "approximate_cluster95_upper": 0.41015625,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.2578125,
+        "event_count": 66,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.30670595324097294
+      },
+      "reachClose": {
+        "approximate_cluster95_upper": 0.46484375,
+        "data_screening_upper_below_half": true,
+        "empirical_event_probability": 0.3046875,
+        "event_count": 78,
+        "formal_uniform_infeasibility_certificate": false,
+        "n": 256,
+        "nominal_iid_CP95_upper": 0.35549536401932313
+      }
+    },
+    "failure_costs_retained": true,
+    "pooled_close_groups": 4,
+    "qualification": "The event inclusion is exact; bootstrap coverage is approximate, pointwise, and not a certificate for any untested Close or continuous interface. Nominal CP requires iid episodes, which is not established by repeated configurations/processes and shared candidates. No already-paid measurement saving is claimed.",
+    "requested_bootstrap_replicates": 1000,
+    "structural_bound": "q_Close(D,C) <= P(reachClose, prefix_T<=D, prefix_C<=C) for a fixed prefix law and nonnegative downstream costs",
+    "time_limited": false
+  },
+  "prefix_pool": {
+    "observations": 256,
+    "qualification": "The four empirical groups are samples of one fixed prefix policy law, not four selectable prefix policies or 256 independent scenes.",
+    "same_prefix_for_every_candidate": true,
+    "source_groups": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  "protocol": "wp9-e4-close-component-composition-v1",
+  "qualifications": [
+    "Retrospective component-model experiment; the existing VAL data were already viewed before WP9.",
+    "Native Close removes the bowl; native-versus-chain differences may involve the environment kernel as well as input distributions.",
+    "A K3 bin is a coarse empirical condition, not a uniform contract for every physical state in that bin.",
+    "Pooled independent empirical convolution intentionally discards remaining prefix-state/resource-to-Close dependence.",
+    "All failures and zero-action entries remain in their actual denominators and resource accounting."
+  ],
+  "queries": [
+    {
+      "contact_budget": 9604.674575150013,
+      "duration_budget": 548,
+      "pmin": 0.5,
+      "query_id": "D0_C0"
+    },
+    {
+      "contact_budget": 14790.683506965637,
+      "duration_budget": 548,
+      "pmin": 0.5,
+      "query_id": "D0_C1"
+    },
+    {
+      "contact_budget": 17111.73706150055,
+      "duration_budget": 548,
+      "pmin": 0.5,
+      "query_id": "D0_C2"
+    },
+    {
+      "contact_budget": 9604.674575150013,
+      "duration_budget": 5000,
+      "pmin": 0.5,
+      "query_id": "D1_C0"
+    },
+    {
+      "contact_budget": 14790.683506965637,
+      "duration_budget": 5000,
+      "pmin": 0.5,
+      "query_id": "D1_C1"
+    },
+    {
+      "contact_budget": 17111.73706150055,
+      "duration_budget": 5000,
+      "pmin": 0.5,
+      "query_id": "D1_C2"
+    }
+  ],
+  "runtime": {
+    "CPU_only": true,
+    "VAL_read": false,
+    "completed_utc": "2026-12-07T05:13:41.624459+00:00",
+    "elapsed_seconds": 0.15504188486374915,
+    "pid": 2166504,
+    "start_ticks": "115456307",
+    "started_utc": "2026-12-07T05:13:41.469435+00:00"
+  },
+  "source_sha256": "6cbc2b2f98c0ab384c19a27161ab9007c7c3b156e4566d12e9dbb19585cbd4f8",
+  "split": "TRAIN",
+  "study_plan_sha256": "2e6e0129eaa1bc6033317fc8da5341658d5e98962283bfafbea605a95d6c7d39",
+  "study_seed": 7000
+}

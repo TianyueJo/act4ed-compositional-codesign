@@ -1,0 +1,167 @@
+{
+  "files": [
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_smoke/results/ev6_wp11_confirmation_smoke_b0/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/smoke/ev6_wp11_confirmation_smoke_b0/episodes.csv",
+      "sha256": "25d1a82c7bc8d1d122e07bb5e03db13b0f5d09991e9ce06f6290dfa552406dce"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_smoke/results/ev6_wp11_confirmation_smoke_b0/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/smoke/ev6_wp11_confirmation_smoke_b0/stages.csv",
+      "sha256": "b7157299678f344161051972d79425078401d006b75880dd139f696f65b7db3d"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_smoke/results/ev6_wp11_confirmation_smoke_b0/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/smoke/ev6_wp11_confirmation_smoke_b0/handoffs.jsonl",
+      "sha256": "67bfb581f0a825193eece1d893a596bb62592b4f6d0a48762b8a5014428c2402"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b0/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b0/episodes.csv",
+      "sha256": "6a54f64729c0bfc831a760eda1cde458ff986dfb17ea37c5e4597da02141dac5"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b0/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b0/stages.csv",
+      "sha256": "905d798698bbb01a573740b4e4c8ee13d7247ac2cfeee30dfa45c37d22190053"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b0/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b0/handoffs.jsonl",
+      "sha256": "4ae15a1660bfaa730a7cb149e58f936768be2b75e12c607bee9637345b081878"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b1/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b1/episodes.csv",
+      "sha256": "a38b4a5f1b6e77503c2da191f10cc6c7831fa8d6585af8529b44e629fd2bc380"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b1/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b1/stages.csv",
+      "sha256": "514f9146fd16db65020bb0434acb5947e2f3e7b5af0aaa563e0d421f27d4ef48"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b1/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b1/handoffs.jsonl",
+      "sha256": "bc21b208800ecb74f1d5d8f189046137dee4b6148bc727b22f8d5b68cdaa1044"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b2/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b2/episodes.csv",
+      "sha256": "4082c91dc8887548ee28f1551e938accdb04a1152105e3e23b9ea24c31ff83f9"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b2/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b2/stages.csv",
+      "sha256": "c5a21943b1b8daae400b5491652b61aff4c10443a5288d385354d44c8e39cf0a"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b2/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b2/handoffs.jsonl",
+      "sha256": "66008cd6d73744bb5c0d8eb2e36a1a8a8f0a811b9fb2b896fd419aea4e129300"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b3/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b3/episodes.csv",
+      "sha256": "b298a2ce55d63ea8196f7facd17c510ab892a46b60890a02dda4a68ac96aa435"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b3/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b3/stages.csv",
+      "sha256": "4d79938a4b6ed3d305f6d3f35c1123ade07694b2296ca2227bfeb33bb63a35c1"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b3/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b3/handoffs.jsonl",
+      "sha256": "33ce29bc59237485ddfdfab6e54b0a6ec195c055250658ba01a2b7577068e5a9"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b4/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b4/episodes.csv",
+      "sha256": "2bc0d5069f0ebf73beaa1150ceaa816b05894a85d0df1be1871f987a5ddbf813"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b4/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b4/stages.csv",
+      "sha256": "7f758cad04ad4f40fe3013f8d61e006198e8e458c049e3bc2904ba32e0d63361"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b4/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b4/handoffs.jsonl",
+      "sha256": "9846be894aeeac8bc3dccb064349d18c1e8b55ad3b6fb96e6f71b395d8a0898d"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b5/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b5/episodes.csv",
+      "sha256": "c22904fc4fad1a26e334095e32e637b9adfbe31b82615dbaf83e56451b80e040"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b5/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b5/stages.csv",
+      "sha256": "a6dc54f042be6d53ea72bf53c5cb40a0bddc8aa8469832f50f1a2d07d9e7cf16"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b5/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b5/handoffs.jsonl",
+      "sha256": "553252e8e26436d1ddcfc6c2228c41b2295645b2ce256401243936f81e340177"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b6/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b6/episodes.csv",
+      "sha256": "f4570f2b2b5dad91a823a154cbfcce7c546d99f59a7d129de0109dae2e05c326"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b6/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b6/stages.csv",
+      "sha256": "5146a66396c1036961925606d3139bb4d49e88d8e28ed8e6932c2f19fabd99a3"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b6/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b6/handoffs.jsonl",
+      "sha256": "7e035367b0bf003b5c0b7de58c9c8b4c883e528f6d1e5fd911c108de255406c3"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b7/episodes.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b7/episodes.csv",
+      "sha256": "889e900b85cd998e1491a74267d0ae43008bbb0d20b21cefa52cbcdb475d379d"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b7/stages.csv",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b7/stages.csv",
+      "sha256": "794de3c7208071e83ad5bc7aae96a99e1ae1c228eafa943250eb43eec0f2415e"
+    },
+    {
+      "canonical_path": "study:///outputs/pipeline/ev6_wp11_confirmation_final/results/ev6_wp11_confirmation_final_b7/handoffs.jsonl",
+      "count_costs_once": true,
+      "path": "study:///outputs/wp11_tradeoff_confirmation_20261207_v1/raw/final/ev6_wp11_confirmation_final_b7/handoffs.jsonl",
+      "sha256": "3175dfbc283348c073db88b16cd58b9c16b9762926dd7a01a7ab25f1a24efc5c"
+    }
+  ],
+  "smoke_excluded_from_inference": true
+}

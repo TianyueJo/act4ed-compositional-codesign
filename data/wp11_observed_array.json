@@ -1,0 +1,2319 @@
+{
+  "array": [
+    [
+      [
+        1.0,
+        88.0,
+        3646.2284297943115
+      ],
+      [
+        1.0,
+        107.0,
+        9344.865768432617
+      ],
+      [
+        0.0,
+        98.0,
+        10003.24965763092
+      ],
+      [
+        1.0,
+        96.0,
+        7609.523193359375
+      ],
+      [
+        1.0,
+        90.0,
+        4745.047383308411
+      ],
+      [
+        0.0,
+        56.0,
+        10027.955839157104
+      ],
+      [
+        1.0,
+        89.0,
+        3580.716522216797
+      ],
+      [
+        1.0,
+        98.0,
+        3171.5609283447266
+      ],
+      [
+        1.0,
+        96.0,
+        5262.957862854004
+      ],
+      [
+        1.0,
+        101.0,
+        7818.810371398926
+      ],
+      [
+        1.0,
+        94.0,
+        6081.896255493164
+      ],
+      [
+        1.0,
+        98.0,
+        7342.187202453613
+      ],
+      [
+        1.0,
+        95.0,
+        7027.741409301758
+      ],
+      [
+        0.0,
+        90.0,
+        10033.773551940918
+      ],
+      [
+        1.0,
+        101.0,
+        7965.998279571533
+      ],
+      [
+        1.0,
+        95.0,
+        3710.6620712280273
+      ],
+      [
+        1.0,
+        107.0,
+        5896.524789810181
+      ],
+      [
+        1.0,
+        121.0,
+        4239.380317687988
+      ],
+      [
+        1.0,
+        98.0,
+        3709.283350944519
+      ],
+      [
+        1.0,
+        183.0,
+        5918.165832519531
+      ],
+      [
+        1.0,
+        92.0,
+        6379.02343082428
+      ],
+      [
+        1.0,
+        86.0,
+        3191.813446044922
+      ],
+      [
+        1.0,
+        98.0,
+        9703.001602172852
+      ],
+      [
+        1.0,
+        96.0,
+        3886.8637733459473
+      ],
+      [
+        1.0,
+        91.0,
+        6770.2347412109375
+      ],
+      [
+        1.0,
+        107.0,
+        6889.340927124023
+      ],
+      [
+        0.0,
+        199.0,
+        5450.717727661133
+      ],
+      [
+        1.0,
+        84.0,
+        5206.2805252075195
+      ],
+      [
+        1.0,
+        84.0,
+        4836.485000610352
+      ],
+      [
+        1.0,
+        94.0,
+        6204.0163650512695
+      ],
+      [
+        1.0,
+        97.0,
+        9428.50517654419
+      ],
+      [
+        1.0,
+        91.0,
+        4725.707248687744
+      ],
+      [
+        0.0,
+        63.0,
+        10002.308057785034
+      ],
+      [
+        1.0,
+        98.0,
+        7948.529376983643
+      ],
+      [
+        1.0,
+        95.0,
+        4995.745872497559
+      ],
+      [
+        1.0,
+        92.0,
+        3313.7330017089844
+      ],
+      [
+        0.0,
+        157.0,
+        9172.590083479881
+      ],
+      [
+        1.0,
+        122.0,
+        10221.543025970459
+      ],
+      [
+        1.0,
+        113.0,
+        11428.961776733398
+      ],
+      [
+        0.0,
+        43.0,
+        10448.322059631348
+      ],
+      [
+        1.0,
+        90.0,
+        3208.8871841430664
+      ],
+      [
+        0.0,
+        91.0,
+        8472.31280708313
+      ],
+      [
+        1.0,
+        107.0,
+        9123.884256362915
+      ],
+      [
+        1.0,
+        98.0,
+        4204.136669158936
+      ],
+      [
+        1.0,
+        97.0,
+        6046.07773900032
+      ],
+      [
+        1.0,
+        102.0,
+        7461.64998626709
+      ],
+      [
+        1.0,
+        95.0,
+        6029.758070230484
+      ],
+      [
+        1.0,
+        99.0,
+        5470.345367431641
+      ],
+      [
+        1.0,
+        93.0,
+        8278.581909179688
+      ],
+      [
+        1.0,
+        102.0,
+        6554.739780426025
+      ],
+      [
+        1.0,
+        92.0,
+        4386.101280212402
+      ],
+      [
+        1.0,
+        86.0,
+        3062.343704223633
+      ],
+      [
+        1.0,
+        101.0,
+        2890.509220123291
+      ],
+      [
+        0.0,
+        67.0,
+        10037.95185470581
+      ],
+      [
+        1.0,
+        107.0,
+        6604.803504943848
+      ],
+      [
+        1.0,
+        92.0,
+        3992.5274047851562
+      ],
+      [
+        1.0,
+        100.0,
+        7829.835716247559
+      ],
+      [
+        1.0,
+        105.0,
+        3847.7481536865234
+      ],
+      [
+        1.0,
+        99.0,
+        7243.572578430176
+      ],
+      [
+        1.0,
+        99.0,
+        7767.935333251953
+      ],
+      [
+        1.0,
+        101.0,
+        5584.181213378906
+      ],
+      [
+        0.0,
+        63.0,
+        11898.386697769165
+      ],
+      [
+        1.0,
+        95.0,
+        7820.74503326416
+      ],
+      [
+        1.0,
+        89.0,
+        2826.762649536133
+      ],
+      [
+        0.0,
+        199.0,
+        4210.750339508057
+      ],
+      [
+        0.0,
+        70.0,
+        10000.732711791992
+      ],
+      [
+        1.0,
+        88.0,
+        3235.891834259033
+      ],
+      [
+        1.0,
+        88.0,
+        6195.383460998535
+      ],
+      [
+        1.0,
+        102.0,
+        6501.33780002594
+      ],
+      [
+        1.0,
+        92.0,
+        4477.067687988281
+      ],
+      [
+        1.0,
+        100.0,
+        4239.8143520355225
+      ],
+      [
+        1.0,
+        89.0,
+        5774.929351806641
+      ],
+      [
+        0.0,
+        199.0,
+        8709.528297424316
+      ],
+      [
+        0.0,
+        33.0,
+        11045.26969909668
+      ],
+      [
+        1.0,
+        85.0,
+        4305.177780151367
+      ],
+      [
+        1.0,
+        107.0,
+        8799.41732788086
+      ],
+      [
+        1.0,
+        105.0,
+        8149.896936416626
+      ],
+      [
+        1.0,
+        86.0,
+        6147.8062026798725
+      ],
+      [
+        1.0,
+        92.0,
+        4954.173538208008
+      ],
+      [
+        0.0,
+        46.0,
+        10022.434383392334
+      ],
+      [
+        1.0,
+        102.0,
+        7397.152671813965
+      ],
+      [
+        1.0,
+        122.0,
+        8902.536918640137
+      ],
+      [
+        1.0,
+        84.0,
+        3105.560386657715
+      ],
+      [
+        1.0,
+        97.0,
+        7004.731338500977
+      ],
+      [
+        1.0,
+        97.0,
+        5596.902992248535
+      ],
+      [
+        1.0,
+        92.0,
+        4770.20078086853
+      ],
+      [
+        1.0,
+        142.0,
+        7717.573999404907
+      ],
+      [
+        1.0,
+        111.0,
+        6409.1721267700195
+      ],
+      [
+        1.0,
+        95.0,
+        4802.031341552734
+      ],
+      [
+        0.0,
+        62.0,
+        10168.088716506958
+      ],
+      [
+        1.0,
+        86.0,
+        3873.9516525268555
+      ],
+      [
+        1.0,
+        92.0,
+        4613.372440338135
+      ],
+      [
+        1.0,
+        96.0,
+        4237.283807754517
+      ],
+      [
+        1.0,
+        108.0,
+        8173.472240447998
+      ],
+      [
+        1.0,
+        90.0,
+        4036.498191833496
+      ],
+      [
+        1.0,
+        92.0,
+        5220.746765136719
+      ],
+      [
+        1.0,
+        105.0,
+        8731.25121307373
+      ],
+      [
+        1.0,
+        86.0,
+        3673.6573181152344
+      ],
+      [
+        1.0,
+        115.0,
+        7437.9304275512695
+      ],
+      [
+        1.0,
+        89.0,
+        4245.464324951172
+      ],
+      [
+        1.0,
+        100.0,
+        7959.836395263672
+      ],
+      [
+        1.0,
+        93.0,
+        5186.420562744141
+      ],
+      [
+        0.0,
+        278.0,
+        9046.453952789307
+      ],
+      [
+        1.0,
+        111.0,
+        4549.561837852001
+      ],
+      [
+        1.0,
+        115.0,
+        7642.148529052734
+      ],
+      [
+        0.0,
+        14.0,
+        12369.5322265625
+      ],
+      [
+        1.0,
+        104.0,
+        8692.667694091797
+      ],
+      [
+        1.0,
+        93.0,
+        3332.6278533935547
+      ],
+      [
+        1.0,
+        94.0,
+        5953.440059661865
+      ],
+      [
+        1.0,
+        97.0,
+        4758.361473083496
+      ],
+      [
+        1.0,
+        98.0,
+        6512.131546020508
+      ],
+      [
+        1.0,
+        90.0,
+        4511.089954376221
+      ],
+      [
+        1.0,
+        94.0,
+        4547.625465393066
+      ],
+      [
+        1.0,
+        88.0,
+        3396.8118438720703
+      ],
+      [
+        1.0,
+        98.0,
+        4009.212600708008
+      ],
+      [
+        0.0,
+        199.0,
+        7715.87071159482
+      ],
+      [
+        1.0,
+        97.0,
+        4561.615921020508
+      ],
+      [
+        1.0,
+        88.0,
+        4939.668514251709
+      ],
+      [
+        1.0,
+        91.0,
+        7718.6951904296875
+      ],
+      [
+        1.0,
+        90.0,
+        3816.325623989105
+      ],
+      [
+        1.0,
+        90.0,
+        3537.9942932128906
+      ],
+      [
+        1.0,
+        91.0,
+        5379.055084228516
+      ],
+      [
+        1.0,
+        88.0,
+        4826.2274169921875
+      ],
+      [
+        1.0,
+        91.0,
+        4820.241363525391
+      ],
+      [
+        1.0,
+        95.0,
+        7161.870803833008
+      ],
+      [
+        1.0,
+        95.0,
+        5825.372344970703
+      ],
+      [
+        1.0,
+        106.0,
+        8350.246215820312
+      ],
+      [
+        1.0,
+        95.0,
+        5436.28515625
+      ]
+    ],
+    [
+      [
+        1.0,
+        90.0,
+        3092.046585083008
+      ],
+      [
+        1.0,
+        111.0,
+        7273.382166862488
+      ],
+      [
+        1.0,
+        138.0,
+        4941.507293701172
+      ],
+      [
+        1.0,
+        101.0,
+        6736.526596069336
+      ],
+      [
+        1.0,
+        92.0,
+        4911.895561218262
+      ],
+      [
+        1.0,
+        104.0,
+        8845.14451494813
+      ],
+      [
+        1.0,
+        92.0,
+        4954.673248291016
+      ],
+      [
+        1.0,
+        98.0,
+        2670.7266387939453
+      ],
+      [
+        0.0,
+        199.0,
+        7579.758012056351
+      ],
+      [
+        1.0,
+        106.0,
+        4728.057769775391
+      ],
+      [
+        1.0,
+        91.0,
+        4211.109092712402
+      ],
+      [
+        1.0,
+        98.0,
+        4559.0407638549805
+      ],
+      [
+        1.0,
+        98.0,
+        4447.324920654297
+      ],
+      [
+        1.0,
+        119.0,
+        6233.899887084961
+      ],
+      [
+        1.0,
+        105.0,
+        7091.784454345703
+      ],
+      [
+        0.0,
+        199.0,
+        7013.030045032501
+      ],
+      [
+        1.0,
+        104.0,
+        3892.9588317871094
+      ],
+      [
+        1.0,
+        125.0,
+        4560.027599334717
+      ],
+      [
+        1.0,
+        103.0,
+        3727.5037059783936
+      ],
+      [
+        1.0,
+        98.0,
+        5567.744186401367
+      ],
+      [
+        1.0,
+        94.0,
+        6270.687316894531
+      ],
+      [
+        1.0,
+        84.0,
+        2215.3986053466797
+      ],
+      [
+        1.0,
+        86.0,
+        5337.391624450684
+      ],
+      [
+        1.0,
+        94.0,
+        3966.33740234375
+      ],
+      [
+        1.0,
+        93.0,
+        4801.816909790039
+      ],
+      [
+        1.0,
+        110.0,
+        5571.899770736694
+      ],
+      [
+        1.0,
+        111.0,
+        6518.361801147461
+      ],
+      [
+        1.0,
+        89.0,
+        7129.253074645996
+      ],
+      [
+        1.0,
+        98.0,
+        5335.742324829102
+      ],
+      [
+        1.0,
+        91.0,
+        4264.508155822754
+      ],
+      [
+        1.0,
+        105.0,
+        9129.801139831543
+      ],
+      [
+        1.0,
+        117.0,
+        3383.0004806518555
+      ],
+      [
+        0.0,
+        35.0,
+        27128.80355834961
+      ],
+      [
+        1.0,
+        99.0,
+        4660.130744934082
+      ],
+      [
+        1.0,
+        102.0,
+        4420.181167602539
+      ],
+      [
+        1.0,
+        99.0,
+        4231.885971069336
+      ],
+      [
+        1.0,
+        100.0,
+        5872.824757099152
+      ],
+      [
+        1.0,
+        128.0,
+        5537.507957458496
+      ],
+      [
+        0.0,
+        16.0,
+        10332.819122314453
+      ],
+      [
+        0.0,
+        41.0,
+        10001.732719421387
+      ],
+      [
+        1.0,
+        98.0,
+        3500.612274169922
+      ],
+      [
+        1.0,
+        97.0,
+        5421.075988769531
+      ],
+      [
+        1.0,
+        124.0,
+        5484.738515853882
+      ],
+      [
+        1.0,
+        103.0,
+        4408.654988884926
+      ],
+      [
+        1.0,
+        91.0,
+        3988.631881713867
+      ],
+      [
+        1.0,
+        104.0,
+        5254.610916137695
+      ],
+      [
+        1.0,
+        100.0,
+        3281.568893432617
+      ],
+      [
+        1.0,
+        103.0,
+        5533.812675476074
+      ],
+      [
+        1.0,
+        101.0,
+        9910.268783569336
+      ],
+      [
+        1.0,
+        112.0,
+        4212.148252487183
+      ],
+      [
+        1.0,
+        107.0,
+        4509.406213760376
+      ],
+      [
+        1.0,
+        89.0,
+        3767.523193359375
+      ],
+      [
+        1.0,
+        86.0,
+        2751.2047729492188
+      ],
+      [
+        0.0,
+        102.0,
+        10027.055702924728
+      ],
+      [
+        1.0,
+        192.0,
+        5550.5866355896
+      ],
+      [
+        1.0,
+        93.0,
+        4804.371032714844
+      ],
+      [
+        1.0,
+        97.0,
+        6409.597679138184
+      ],
+      [
+        1.0,
+        89.0,
+        2663.1510620117188
+      ],
+      [
+        1.0,
+        101.0,
+        7408.444404602051
+      ],
+      [
+        1.0,
+        105.0,
+        7048.369926452637
+      ],
+      [
+        1.0,
+        108.0,
+        3789.1112098693848
+      ],
+      [
+        1.0,
+        111.0,
+        4019.360092163086
+      ],
+      [
+        1.0,
+        99.0,
+        5275.7398681640625
+      ],
+      [
+        1.0,
+        114.0,
+        3500.0618743896484
+      ],
+      [
+        0.0,
+        16.0,
+        20076.433349609375
+      ],
+      [
+        1.0,
+        101.0,
+        7025.930797576904
+      ],
+      [
+        1.0,
+        90.0,
+        3295.083526611328
+      ],
+      [
+        1.0,
+        91.0,
+        4411.891876220703
+      ],
+      [
+        1.0,
+        106.0,
+        6278.099075317383
+      ],
+      [
+        1.0,
+        129.0,
+        5363.213043212891
+      ],
+      [
+        1.0,
+        123.0,
+        3190.6244354248047
+      ],
+      [
+        1.0,
+        90.0,
+        4099.15625
+      ],
+      [
+        1.0,
+        144.0,
+        9411.468794703484
+      ],
+      [
+        1.0,
+        100.0,
+        4604.762512207031
+      ],
+      [
+        1.0,
+        95.0,
+        5070.449569702148
+      ],
+      [
+        1.0,
+        110.0,
+        5610.465690612793
+      ],
+      [
+        1.0,
+        105.0,
+        5383.091934204102
+      ],
+      [
+        1.0,
+        88.0,
+        4151.953872680664
+      ],
+      [
+        1.0,
+        93.0,
+        4594.037734985352
+      ],
+      [
+        1.0,
+        119.0,
+        6747.700355529785
+      ],
+      [
+        1.0,
+        103.0,
+        5726.339971542358
+      ],
+      [
+        1.0,
+        109.0,
+        5728.188259124756
+      ],
+      [
+        1.0,
+        86.0,
+        2950.750594139099
+      ],
+      [
+        1.0,
+        98.0,
+        4642.2607498168945
+      ],
+      [
+        1.0,
+        99.0,
+        5006.510629653931
+      ],
+      [
+        1.0,
+        105.0,
+        5469.526634216309
+      ],
+      [
+        1.0,
+        161.0,
+        6876.102275848389
+      ],
+      [
+        1.0,
+        128.0,
+        5578.207508087158
+      ],
+      [
+        1.0,
+        93.0,
+        4240.026184082031
+      ],
+      [
+        0.0,
+        108.0,
+        10063.498208880424
+      ],
+      [
+        1.0,
+        92.0,
+        2892.744861602783
+      ],
+      [
+        1.0,
+        92.0,
+        3176.3056030273438
+      ],
+      [
+        1.0,
+        106.0,
+        4554.843528747559
+      ],
+      [
+        1.0,
+        101.0,
+        7210.710899353027
+      ],
+      [
+        1.0,
+        93.0,
+        3157.022703409195
+      ],
+      [
+        1.0,
+        94.0,
+        6585.568893432617
+      ],
+      [
+        1.0,
+        110.0,
+        5904.758213043213
+      ],
+      [
+        1.0,
+        86.0,
+        2918.275131225586
+      ],
+      [
+        1.0,
+        111.0,
+        6855.790153503418
+      ],
+      [
+        1.0,
+        109.0,
+        8317.841413497925
+      ],
+      [
+        1.0,
+        109.0,
+        6132.855078577995
+      ],
+      [
+        1.0,
+        96.0,
+        5506.816138267517
+      ],
+      [
+        1.0,
+        92.0,
+        3717.745849609375
+      ],
+      [
+        1.0,
+        102.0,
+        7215.787872314453
+      ],
+      [
+        1.0,
+        108.0,
+        5354.373514175415
+      ],
+      [
+        1.0,
+        104.0,
+        7436.394324302673
+      ],
+      [
+        0.0,
+        82.0,
+        10114.99984741211
+      ],
+      [
+        1.0,
+        110.0,
+        4070.2212982177734
+      ],
+      [
+        1.0,
+        97.0,
+        3594.4269104003906
+      ],
+      [
+        1.0,
+        122.0,
+        3686.7204084396362
+      ],
+      [
+        1.0,
+        93.0,
+        4173.159896850586
+      ],
+      [
+        1.0,
+        98.0,
+        3582.2783393859863
+      ],
+      [
+        1.0,
+        95.0,
+        4504.37654876709
+      ],
+      [
+        0.0,
+        199.0,
+        9647.087414264679
+      ],
+      [
+        1.0,
+        145.0,
+        4032.8843207359314
+      ],
+      [
+        0.0,
+        199.0,
+        6960.213425159454
+      ],
+      [
+        1.0,
+        103.0,
+        4352.464004516602
+      ],
+      [
+        1.0,
+        89.0,
+        4762.599792480469
+      ],
+      [
+        1.0,
+        100.0,
+        5666.705242156982
+      ],
+      [
+        1.0,
+        96.0,
+        3037.7283821105957
+      ],
+      [
+        1.0,
+        93.0,
+        2825.2835540771484
+      ],
+      [
+        1.0,
+        95.0,
+        4267.590476989746
+      ],
+      [
+        1.0,
+        95.0,
+        4677.6120529174805
+      ],
+      [
+        1.0,
+        101.0,
+        2934.107223510742
+      ],
+      [
+        1.0,
+        94.0,
+        5703.898292541504
+      ],
+      [
+        1.0,
+        132.0,
+        7060.9007358551025
+      ],
+      [
+        1.0,
+        107.0,
+        6770.208221435547
+      ],
+      [
+        1.0,
+        98.0,
+        3877.3222122192383
+      ]
+    ]
+  ],
+  "cids": [
+    "O6/P3",
+    "O4/P7"
+  ],
+  "layout": [
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_647.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_501.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_201.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_431.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_32.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_701.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_203.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_115.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_565.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_153.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_956.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_351.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_390.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_476.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_749.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 0,
+      "block": 0,
+      "evaluation_seed": 211000,
+      "init": "val/set_table/episode_393.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_73.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_807.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_651.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_278.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_225.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_196.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_586.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_448.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_905.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_424.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_89.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_126.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_173.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_969.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_96.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 1,
+      "block": 1,
+      "evaluation_seed": 212000,
+      "init": "val/set_table/episode_261.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_187.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_241.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_468.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_891.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_234.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_566.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_86.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_752.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_984.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_723.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_158.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_87.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_161.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_409.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_175.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 2,
+      "block": 2,
+      "evaluation_seed": 213000,
+      "init": "val/set_table/episode_43.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_282.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_799.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_5.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_922.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_92.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_136.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_878.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_977.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_867.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_106.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_791.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_787.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_113.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_18.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_713.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 3,
+      "block": 3,
+      "evaluation_seed": 214000,
+      "init": "val/set_table/episode_162.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_200.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_376.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_301.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_472.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_117.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_951.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_720.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_392.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_930.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_473.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_695.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_419.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_893.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_122.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_694.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 4,
+      "block": 4,
+      "evaluation_seed": 215000,
+      "init": "val/set_table/episode_976.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_829.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_140.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_587.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_567.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_838.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_688.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_769.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_559.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_511.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_972.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_450.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_340.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_839.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_404.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_56.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 5,
+      "block": 5,
+      "evaluation_seed": 216000,
+      "init": "val/set_table/episode_594.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_125.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_803.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_665.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_139.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_1.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_671.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_0.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_778.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_795.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_686.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_784.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_634.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_00.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_54.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_15.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_983.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_01.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_708.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_03.scene_instance.json"
+    },
+    {
+      "batch": 6,
+      "block": 6,
+      "evaluation_seed": 217000,
+      "init": "val/set_table/episode_223.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_07.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_585.json",
+      "lane": 0,
+      "scene": "v3_sc3_staging_05.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_387.json",
+      "lane": 1,
+      "scene": "v3_sc3_staging_06.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_580.json",
+      "lane": 2,
+      "scene": "v3_sc3_staging_09.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_670.json",
+      "lane": 3,
+      "scene": "v3_sc3_staging_16.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_820.json",
+      "lane": 4,
+      "scene": "v3_sc3_staging_11.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_389.json",
+      "lane": 5,
+      "scene": "v3_sc3_staging_20.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_403.json",
+      "lane": 6,
+      "scene": "v3_sc3_staging_19.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_763.json",
+      "lane": 7,
+      "scene": "v3_sc3_staging_02.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_348.json",
+      "lane": 8,
+      "scene": "v3_sc3_staging_04.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_611.json",
+      "lane": 9,
+      "scene": "v3_sc3_staging_17.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_959.json",
+      "lane": 10,
+      "scene": "v3_sc3_staging_12.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_516.json",
+      "lane": 11,
+      "scene": "v3_sc3_staging_13.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_995.json",
+      "lane": 12,
+      "scene": "v3_sc3_staging_18.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_245.json",
+      "lane": 13,
+      "scene": "v3_sc3_staging_08.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_2.json",
+      "lane": 14,
+      "scene": "v3_sc3_staging_10.scene_instance.json"
+    },
+    {
+      "batch": 7,
+      "block": 7,
+      "evaluation_seed": 218000,
+      "init": "val/set_table/episode_754.json",
+      "lane": 15,
+      "scene": "v3_sc3_staging_14.scene_instance.json"
+    }
+  ],
+  "smoke_excluded": true
+}

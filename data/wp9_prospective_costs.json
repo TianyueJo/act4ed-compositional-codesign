@@ -1,0 +1,11 @@
+{
+  "control_cap": 588800,
+  "mirrored_data_counted_once": true,
+  "new_control_confirmed": 241792,
+  "new_control_reserved": 241792,
+  "new_training": 0,
+  "new_updates": 0,
+  "raw_lane_tick_cap": 70656,
+  "raw_lane_ticks_confirmed": 5888,
+  "raw_lane_ticks_reserved": 5888
+}

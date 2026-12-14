@@ -1,0 +1,108 @@
+{
+  "Close_entry_count": 78,
+  "DATA_AUDIT_sha256": "06b13e67e7359fd6ccd9243fc87a84c083e4266c91e1f8db5996fee61a743467",
+  "VAL_read": false,
+  "generated_utc": "2026-12-07T05:11:43.995530+00:00",
+  "missing_opening_count": 78,
+  "new_environment_interactions": 0,
+  "qualification": "Actual stored stage6->7 handoffs have no articulation opening field; no zero fill. Frozen PLAN requires candidate-wide K1 fallback. This is not an E0 count mismatch.",
+  "raw_commit_sources": [
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b0/fresh_cases/832d39c3e2b78828d240/attempt_0001/evaluation/episode_commits/832d39c3e2b78828d2406ec3.json",
+      "sha256": "60112c68ff47ad84af577fc39800507c991c00dc2ba603f296213859390b94c1"
+    },
+    {
+      "Close_entries": 3,
+      "missing_articulation_opening_fraction": 3,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b0/fresh_cases/29d383b1702a26c74315/attempt_0001/evaluation/episode_commits/29d383b1702a26c74315c392.json",
+      "sha256": "9f915239cb4da8c7725f3c34ebb81dff01a968f9f11c2a50f358e2396a3938cb"
+    },
+    {
+      "Close_entries": 7,
+      "missing_articulation_opening_fraction": 7,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b0/fresh_cases/6148a4f3c9ea07b0ffef/attempt_0001/evaluation/episode_commits/6148a4f3c9ea07b0ffef46da.json",
+      "sha256": "d418ed4a0a52e656505383cc1dc3eb7641a6fd24eac16b14fdad42f65e5ec80d"
+    },
+    {
+      "Close_entries": 3,
+      "missing_articulation_opening_fraction": 3,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b0/fresh_cases/d9894f914b9a69b5f8d0/attempt_0001/evaluation/episode_commits/d9894f914b9a69b5f8d02f3c.json",
+      "sha256": "45f3e5f4398459a3fcad22f0b661b19085a4a50dcb227377b1a34dad3dbecd10"
+    },
+    {
+      "Close_entries": 5,
+      "missing_articulation_opening_fraction": 5,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b1/fresh_cases/832d39c3e2b78828d240/attempt_0001/evaluation/episode_commits/832d39c3e2b78828d2406ec3.json",
+      "sha256": "ef0d568add3915e7dc650696d8c1464f53ec55d7fb00b92ec2c271e9fc90babe"
+    },
+    {
+      "Close_entries": 2,
+      "missing_articulation_opening_fraction": 2,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b1/fresh_cases/29d383b1702a26c74315/attempt_0001/evaluation/episode_commits/29d383b1702a26c74315c392.json",
+      "sha256": "e5694d7d9c6351b8fb8dded86f058f09eeea1f2a3518b6e4c6f7178cca6e5d66"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b1/fresh_cases/6148a4f3c9ea07b0ffef/attempt_0001/evaluation/episode_commits/6148a4f3c9ea07b0ffef46da.json",
+      "sha256": "689023e84162b73d544266a347eadd2346277d35bd418d8ca7f237fd2ba37e01"
+    },
+    {
+      "Close_entries": 2,
+      "missing_articulation_opening_fraction": 2,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b1/fresh_cases/d9894f914b9a69b5f8d0/attempt_0001/evaluation/episode_commits/d9894f914b9a69b5f8d02f3c.json",
+      "sha256": "2b51c5d24c232f591910bc56a8f57916913805482a22c0e9388cda65cbcdb850"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b2/fresh_cases/832d39c3e2b78828d240/attempt_0001/evaluation/episode_commits/832d39c3e2b78828d2406ec3.json",
+      "sha256": "36b91c1f57bcb215babbce866451663de60c2c2bf1b0cd5d247487af8902fea3"
+    },
+    {
+      "Close_entries": 3,
+      "missing_articulation_opening_fraction": 3,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b2/fresh_cases/29d383b1702a26c74315/attempt_0001/evaluation/episode_commits/29d383b1702a26c74315c392.json",
+      "sha256": "f48f68971f53a44477b6eca7500530680cab961b0a9bf157c05613bff60c2098"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b2/fresh_cases/6148a4f3c9ea07b0ffef/attempt_0001/evaluation/episode_commits/6148a4f3c9ea07b0ffef46da.json",
+      "sha256": "a44e65eba6d626bb6b85588fd40b6385ae380fc1629703033b6859c96a8f028c"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b2/fresh_cases/d9894f914b9a69b5f8d0/attempt_0001/evaluation/episode_commits/d9894f914b9a69b5f8d02f3c.json",
+      "sha256": "aaaae6e2d1221856e0fad28f57b0f550dbfc9596f56c841c606c5c8330e00899"
+    },
+    {
+      "Close_entries": 5,
+      "missing_articulation_opening_fraction": 5,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b3/fresh_cases/832d39c3e2b78828d240/attempt_0001/evaluation/episode_commits/832d39c3e2b78828d2406ec3.json",
+      "sha256": "bea83711cc70c770640cabbf74a4bd48412b1e065fbed0d8caf1f720e07d94f7"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b3/fresh_cases/29d383b1702a26c74315/attempt_0001/evaluation/episode_commits/29d383b1702a26c74315c392.json",
+      "sha256": "e049a4429c6b664583baf740bf7ee23fe2815a93190af484cb814eb23ceef568"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b3/fresh_cases/6148a4f3c9ea07b0ffef/attempt_0001/evaluation/episode_commits/6148a4f3c9ea07b0ffef46da.json",
+      "sha256": "bac0cb67a83066d933c4ebd7f556e5b6c70796b9edc6975e1dd3f428d277a70f"
+    },
+    {
+      "Close_entries": 6,
+      "missing_articulation_opening_fraction": 6,
+      "path": "outputs/pipeline/ev6_next_closecenter_s7000_calibration/results/ev6_next_closecenter_s7000_cal_b3/fresh_cases/d9894f914b9a69b5f8d0/attempt_0001/evaluation/episode_commits/d9894f914b9a69b5f8d02f3c.json",
+      "sha256": "9b4c5d22f164b9fbb77f7fe0a2bdf1c899ea8b86c00016d31506da61a797c378"
+    }
+  ],
+  "status": "MISSING_TELEMETRY_EXPLICIT"
+}
