@@ -29,13 +29,53 @@ targeted about 2M transitions; actual local receipts are in `configs/`.
 The seeds share the same pretrained parent; they are not independent pretraining
 replicates.
 
-For a fixed initial-state distribution and design, the objective is
+### Objective: finish successfully within both budgets
 
-$$q_\pi(D,C_{\max})=\Pr[\text{native success}\ \land\ T\le D\ \land\ C\le C_{\max}].$$
+As in the slides, we choose one policy for each skill before execution. For
+Open → Pick, the candidate combinations form
+$\Pi=\Pi_{\mathrm{Open}}\times\Pi_{\mathrm{Pick}}$. We score each combination by
+the probability that **the same run succeeds, finishes on time, and stays within
+the contact limit**:
 
-Time is control steps; contact is the cumulative robot-force-sum metric, **not
-energy, damage, or a certified safety limit**. Failures remain in the denominator
-and keep the resources already spent.
+$$q_\pi(r)=\Pr_\mu[\text{success}\ \land\ T\le D\ \land\ C\le C_{\max}],\qquad r=(D,C_{\max}).$$
+
+| Symbol | Meaning |
+|---|---|
+| $\Pi_{\mathrm{Open}},\Pi_{\mathrm{Pick}}$ | Available Open and Pick policies. |
+| $\Pi$ and $\times$ | All candidate combinations; the Cartesian product pairs every Open policy with every Pick policy. Seven of each give 49 combinations. |
+| $\pi\in\Pi$ | One complete design: a fixed choice of one policy per skill. Here, $\pi$ denotes the combination, rather than one neural network. |
+| $\mu$ and $\Pr_\mu$ | The distribution of starting scenes/states, and probability over runs started from that distribution, including execution randomness. |
+| $T$ and $D$ | The run's total number of control steps, and the maximum allowed number of steps. |
+| $C$ and $C_{\max}$ | The run's total contact score, and the maximum allowed contact score. Contact is the cumulative robot-force-sum metric, **not energy, damage, or a certified safety limit**. |
+| $r=(D,C_{\max})$ | The system's time and contact budgets, shared across all stages. |
+| $\text{success}$ and $\land$ | Success uses the benchmark's original task criterion; $\land$ means **all** conditions must hold on the same run. |
+| $q_\pi(r)$ | The probability that design $\pi$ succeeds within both budgets; between 0 and 1. The subscript identifies the design and the argument identifies the budgets. |
+
+For example, $q_\pi(r)=0.6$ means that 60% of runs meet **all three** conditions.
+A successful run that exceeds either budget does not count. Failures remain in
+the denominator and keep the resources already spent.
+
+The slides pose two queries:
+
+$$\pi^*(r)\in\operatorname*{arg\,max}_{\pi\in\Pi}q_\pi(r).$$
+
+**Given budgets, choose a design.** $\operatorname{arg\,max}$ returns the
+combination(s) with the highest success probability within those budgets;
+$\pi^*(r)$ is a chosen maximizer. In experiments, the solver uses estimates
+$\hat q_\pi(r)$ computed from component measurements, then checks its choice on
+validation runs.
+
+$$\mathcal A_p=\operatorname{Min}\{r:\max_{\pi\in\Pi}q_\pi(r)\ge p\}.$$
+
+**Given a success requirement, find minimal budgets.** $p$ is the required
+probability, such as 0.5. $\max$ returns the highest probability among candidate
+designs; the braces collect budgets where some design reaches $p$.
+$\operatorname{Min}$ keeps the budgets that cannot be reduced in one resource
+without increasing the other or losing feasibility. $\mathcal A_p$ is this
+Pareto front: several time–contact trade-offs may qualify, rather than one best
+budget. In the slides' functionality notation $f=(G,p)$, $G$ is the set of
+acceptable final states. Our experiments fix $G$ to native task success and vary
+the reliability requirement $p$.
 
 * **Category theory:** state spaces are objects; fixed skills are stochastic
   kernels with resource consumption and absorbing failure. Kleisli composition
@@ -56,24 +96,75 @@ and keep the resources already spent.
 
 ## Main results
 
-| Test | Result | What it supports |
-|---|---|---|
-| Four-fold pair-held-out Open–Pick prediction | M0 → K1 grid MAE: **0.1053 → 0.0436**, **0.0927 → 0.0416** | Chain-derived measurements improved this offline prediction test; all 16 combinations had already been measured. |
-| Fixed-prefix Close selection | K1 matched the empirical validation best at **6/6** budgets; native models at **3/6** | A useful **retrospective** selection example, not a new blind test. |
-| Prospective Open–Pick routing, seed 7000 | At D=106/C≈6041, both M0 and K1 chose Gentle Open → Continue Pick: **38/64**, Original **29/64** | A local +14.1 percentage-point gain, pointwise scene-cluster interval [4.5, 23.8]. |
-| Same prospective study, tight budget | K1 **3/64**, Original **11/64** at D=93/C≈4512 | Selection is not consistently beneficial. |
-| Unmeasured cross-seed pairs in the 49-design library | K1−M0 MAE **+0.0631**, interval [−0.0345, 0.1091] | The larger-library test did **not** establish a K1 prediction advantage. |
-| New 128-start confirmation of a crossing pair | Fast→Fast ahead by **6.25 pp** when tight; Gentle→Gentle ahead by **7.03 pp** when loose | Expected directions, but **neither confirmed**: Holm-adjusted p=0.1467. |
+The results follow the three questions in slides 11–13. **Native models (M0)**
+use measurements of a skill tested alone. **In-system models (K1)** use
+measurements taken after the preceding skills actually ran. Both predict the
+probability of success within the *whole system's* budgets.
+
+### Q1. What must a skill description keep to compose?
+
+**How a skill performs depends on what the previous skill leaves behind.** For
+example, the same Fast Close policy succeeded **54/64** times when tested alone,
+but only **2/23** times among runs that reached Close after the real task prefix
+on new starts. The standalone
+setup removes the bowl; the real chain retains it. These are different input
+conditions, so the standalone score does not describe the chain reliably.
+
+In the Open–Pick prediction test, we built component models using 12 combinations
+and predicted four excluded combinations, repeating this across four splits.
+Using in-system measurements reduced average probability error from **10.5 to
+4.4 percentage points** for seed 7000, and **9.3 to 4.2 points** for seed 7001.
+An error of four points means the predicted and measured probabilities differ
+by four percentage points on average across the test.
+The improvement was statistically supported in both seeds. This was an offline
+holdout analysis: all 16 combinations had already been measured, so it does not
+demonstrate savings from measuring only 12.
 
 ![Recomputed pair-held-out errors](results/figures/prediction_mae.png)
 
-The contribution is a precise composition model and an empirical investigation
-of its information requirements. We do **not** establish reliable global
-optimality, certified contracts, long-chain search scalability, or reduced total
-measurement cost. New initializations come from familiar scene families, not
-scene OOD. Budget queries are correlated. See the short
-[presentation clarifications](docs/presentation_notes.md), which resolve several
-overstatements in the original slides without changing the historical results.
+### Q2. Do different requirements need different designs?
+
+**A faster combination can be preferable under a tight deadline, while a gentler
+combination can be preferable when more time is available.** With the same
+contact limit of approximately 6,041, a fixed pair was tested on 128 new starts:
+
+| Time limit | Fast Open → Fast Pick | Gentle Open → Gentle Pick | Observed lead |
+|---|---|---|---|
+| 93 control steps | **36/128** within-budget successes | 28/128 | Fast→Fast: **6.3 percentage points** |
+| 106 control steps | 59/128 | **68/128** within-budget successes | Gentle→Gentle: **7.0 percentage points** |
+
+These directions agree with the earlier exploratory results in the slides.
+However, **neither difference passed the prespecified statistical test**
+(adjusted p-value 0.1467). This is suggestive evidence of a time–contact trade-off,
+not a confirmed budget-dependent advantage.
+
+### Q3. Can a solver choose from per-skill models?
+
+**In the Close example, realistic component measurements helped the model choose
+the better final policy.** We fixed the preceding seven stages, predicted the
+whole-chain score for each of four Close policies, and selected the highest
+prediction. In-system models selected Gentle, the best measured candidate, at
+**all six budgets**. Standalone models matched the best at **three of six**;
+their other choices lost 6–9 within-budget successes out of 64 runs. For example,
+at 548 steps and a contact limit of about 14,791, their Original choice achieved
+**8/64**, compared with Gentle's **17/64**. This comparison is **retrospective**:
+the validation outcomes had already been inspected.
+
+In a separate test, choices were frozen **before running new validation trials**.
+At 106 steps and contact limit ≈6,041, both models selected Gentle Open → Continue
+Pick: **38/64** within-budget successes versus **29/64** for Original, a gain of **14.1 percentage
+points** (pointwise interval: 4.5–23.8). This supports that selected combination;
+both models chose it, so it does not establish an advantage of K1 over M0.
+
+**The benefit is not universal.** At a tighter budget, K1's selected combination
+achieved **3/64**, versus Original's **11/64**. On three previously unmeasured
+combinations from the larger 49-design library, K1 did not establish a prediction
+advantage. The project demonstrates useful composition and selection examples,
+but does not establish reliable global optimality or reduced total measurement
+cost. New starts use familiar scene families, rather than unseen scenes. See
+[experiment details](docs/experiments.md) and
+[presentation clarifications](docs/presentation_notes.md) for the full evidence
+and its limits.
 
 ## Reproduce locally — no GPU or assets
 
