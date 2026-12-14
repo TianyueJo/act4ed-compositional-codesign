@@ -37,7 +37,9 @@ $\Pi=\Pi_{\mathrm{Open}}\times\Pi_{\mathrm{Pick}}$. We score each combination by
 the probability that **the same run succeeds, finishes on time, and stays within
 the contact limit**:
 
-$$q_\pi(r)=\Pr_\mu[\text{success}\ \land\ T\le D\ \land\ C\le C_{\max}],\qquad r=(D,C_{\max}).$$
+```math
+q_\pi(r)=\Pr_\mu[\text{success}\ \land\ T\le D\ \land\ C\le C_{\max}],\qquad r=(D,C_{\max}).
+```
 
 | Symbol | Meaning |
 |---|---|
@@ -57,20 +59,24 @@ the denominator and keep the resources already spent.
 
 The slides pose two queries:
 
-$$\pi^*(r)\in\operatorname*{arg\,max}_{\pi\in\Pi}q_\pi(r).$$
+```math
+\pi^*(r)\in\mathrm{arg\,max}_{\pi\in\Pi}\,q_\pi(r).
+```
 
-**Given budgets, choose a design.** $\operatorname{arg\,max}$ returns the
+**Given budgets, choose a design.** $\mathrm{arg\,max}$ returns the
 combination(s) with the highest success probability within those budgets;
 $\pi^*(r)$ is a chosen maximizer. In experiments, the solver uses estimates
 $\hat q_\pi(r)$ computed from component measurements, then checks its choice on
 validation runs.
 
-$$\mathcal A_p=\operatorname{Min}\{r:\max_{\pi\in\Pi}q_\pi(r)\ge p\}.$$
+```math
+\mathcal A_p=\mathrm{Min}\{r:\max_{\pi\in\Pi}q_\pi(r)\ge p\}.
+```
 
 **Given a success requirement, find minimal budgets.** $p$ is the required
 probability, such as 0.5. $\max$ returns the highest probability among candidate
 designs; the braces collect budgets where some design reaches $p$.
-$\operatorname{Min}$ keeps the budgets that cannot be reduced in one resource
+$\mathrm{Min}$ keeps the budgets that cannot be reduced in one resource
 without increasing the other or losing feasibility. $\mathcal A_p$ is this
 Pareto front: several time–contact trade-offs may qualify, rather than one best
 budget. In the slides' functionality notation $f=(G,p)$, $G$ is the set of
