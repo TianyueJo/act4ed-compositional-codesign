@@ -66,17 +66,37 @@ validation runs.
 budgets: reducing either resource would require more of the other or lose
 feasibility. **A<sub>p</sub>** is this frontier for the required probability **p**.
 
-### Composition and selection
+### How we use Kleisli composition
 
-- **Category theory:** state spaces are objects; skills are stochastic kernels
-  recording next states, costs, and failure. Kleisli composition propagates
-  handoff states and adds costs.
-- **Co-design:** functionality specifies outcome and reliability; resources are
-  time and contact. Composed models answer budget queries and produce Pareto
-  frontiers.
-- **Component models:** **M0** uses standalone skill measurements; **K1** pools
-  measurements collected after real upstream skills. We combine their resource
-  distributions to predict each design's within-budget success probability.
+Execution-state spaces are **objects**. Each fixed skill is a **Kleisli morphism**:
+it maps an input state (scene and relevant controller state) to a probability
+distribution over resource costs and either a next state or failure.
+
+For Open → Pick, let **K** represent Open and **L** represent Pick. The composed
+model passes Open's handoff to Pick. For a successful final state:
+
+![(L star K)(u,z given x) sums K(a,y given x) times L(b,z given y) over handoff states y and resource splits a+b=u.](docs/equations/kleisli_composition.svg)
+
+Here **x**, **y**, and **z** are the initial, handoff, and final states;
+**a** and **b** are the two time–contact cost vectors; **u = a + b** is their total.
+**Probabilities multiply along a path, costs add, and probabilities sum across
+paths.** Failure stops execution and retains costs already spent. Composition
+is associative; leaving the state unchanged at zero cost is the identity.
+
+Our solver approximates this composition with empirical skill measurements:
+
+1. **Measure skills.** M0 uses standalone samples. K1 pools downstream samples
+   collected after real handoffs, giving a pooled approximation of the
+   state-dependent model above.
+2. **Compose distributions.** Combine upstream and downstream outcomes and add
+   their time and contact costs.
+3. **Query and select.** Sum the probability of successful outcomes within each
+   budget to obtain q̂<sub>π</sub>(r), then choose a policy combination before
+   execution. Repeating these queries gives the co-design budget frontier.
+
+The [model note](docs/model.md) gives the full kernel definitions and composition
+laws; [empirical.py](src/skill_codesign/empirical.py) implements the sample-based
+composition.
 
 ## Main results
 

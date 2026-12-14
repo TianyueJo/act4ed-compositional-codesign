@@ -22,6 +22,11 @@ EQUATIONS = {
         r"$\mathcal{A}_p=\mathrm{Min}\{\,r:\max_{\pi\in\Pi}\;q_\pi(r)\geq p\,\}$",
         "Pareto-minimal budgets meeting the required success probability",
     ),
+    "kleisli_composition": (
+        r"$(L\star K)(u,z\mid x)=\sum_y\;\sum_{a+b=u}"
+        r"K(a,y\mid x)\,L(b,z\mid y)$",
+        "Kleisli composition sums path probabilities and adds resource costs",
+    ),
 }
 
 
